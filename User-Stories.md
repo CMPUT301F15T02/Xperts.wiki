@@ -127,7 +127,7 @@ As a borrower, I want to enable or disable photograph downloads.
 
 
 
-Offline Behaviour
+Offline Behaviour - will be executed by Huy
 
 US09.01.01
 As an owner, I want to make inventory items while offline, and push application and expense information online once I get connectivity.
