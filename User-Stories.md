@@ -51,7 +51,7 @@ As an owner or borrower, I will have a profile where by my contact information a
 
 As an owner or borrower, I will be able to view the profile of anyone I know of including friends.
 
-Browse Search Inventories of Friends
+#Browse Search Inventories of Friends
 
 ### US03.01.01
 
