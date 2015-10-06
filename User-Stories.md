@@ -1,6 +1,5 @@
 # Inventory
 
-hammad
 
 ###  US01.01.01
 
