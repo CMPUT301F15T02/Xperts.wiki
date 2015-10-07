@@ -1,24 +1,43 @@
-# Inventory
+# Offline Behaviour
 
+UC1||
+|---|---|
+Use case name:| Remove, edit, or add item to inventory
+Triggering event:| The owner wants to remove, edit, or add an item to their inventory
+Brief description:| Allows owners to remove, edit, or add items to their inventory
+Actors:| Owner
+Input:| Owner selects to remove, edit, or add an item to inventory
+Output:| The system displays the inventory.
+Normal Execution Path|1. Actor opens application
+||2.
+||3.
+Exception Path:|
+Test|
 
-###  US01.01.01
+UC2||
+|---|---|
+Use case name:| View inventory
+Triggering event:| The owner wants to view their inventory and its details
+Brief description:| Allows owner to view their current inventory and its details
+Actors:| Owner
+Input:| Owner tells the system they want to view their inventory
+Output:| Inventory from device memory is loaded on to the screen
+Normal Execution Path|1. Owner tells the system they want to view their inventory
+||2. System loads the inventory from device memory
+||3. System displays the inventory on the screen
+Exception Path:| None. Inventory is created by default
+Test| N/A
 
-As an owner, I want to remove, edit, or add an item to my inventory that I want to share. It will have a name, quantity, quality, category, if I want to share it with others, and comments.
-
-### US0 1.02.01
-
-As an owner, I want to view my inventory and its details.
-
-### US01.03.01
-
-As an owner, I want to view each of my inventory items.
-
-### US01.03.01
-
-As an owner, not every item in my inventory will be shared or listed. Items that are not to publicly shared will not be. As an owner, I might use them for trades.
-
-### US01.04.01
-As an owner, I want to edit and modify inventory items.
-
-### US01.05.01
-As an owner, I want to delete inventory items.
+UC3||
+|---|---|
+Use case name:| View inventory items
+Triggering event:| The owner wants to view each of their inventory items
+Brief description:| Allows owners to view items in their inventory
+Actors:| Owner
+Input:| Owner selects to view inventory items
+Output:| The system displays the inventory.
+Normal Execution Path|1. Owner invokes UC2
+||2.
+||3.
+Exception Path:|
+Test|
