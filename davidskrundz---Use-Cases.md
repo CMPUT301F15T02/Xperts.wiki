@@ -12,6 +12,6 @@ As an owner, I want to delete any attached photograph receipt on an item, so tha
 ### US06.04.01
 As a sysadmin, I want each receipt image file to be under 65536 bytes in size.
 
-### US06.04.01
+### US06.05.01
 As a borrower, I want to enable or disable photograph downloads.
 
