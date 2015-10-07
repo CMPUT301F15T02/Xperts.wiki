@@ -28,3 +28,20 @@ As an owner or borrower, I will have a profile where by my contact information a
 ### US02.05.01
 
 As an owner or borrower, I will be able to view the profile of anyone I know of including friends.
+
+Browse Search Inventories of Friends
+US03.01.01
+
+As an borrower, I want to search the inventories of my friends.
+
+US03.01.02
+
+As an borrower, I want to search/browse the inventories of my friends by category.
+
+US03.01.03
+
+As an borrower, I want to search/browse the inventories of my friends by textual query..
+
+US03.02.01
+
+As an owner, any of my publicly shared items will be browseable / searchable by my friends.
