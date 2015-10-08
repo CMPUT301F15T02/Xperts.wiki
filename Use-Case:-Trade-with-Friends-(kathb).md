@@ -43,10 +43,6 @@ Related Artifacts:| US04.03.01
 Notes:|
 Open Issues:|
 
-### US04.04.01
-
-As an owner, upon declining a trade I can offer a counter trade initialized with the items of the declined trade.
-
 |  UC04.03.01 |   |
 |---|---|
 |Use Case Name |OfferCounterTrade|
@@ -87,9 +83,6 @@ Related Artifacts:| US04.05.01
 Notes:|
 Open Issues:|
 
-### US04.06.01
-
-As a borrower, when composing a trade or counter-trade I can delete the trade
 
 |  UC04.05.01 |   |
 |---|---|
@@ -111,9 +104,7 @@ Related Artifacts:| US04.06.01
 Notes:|
 Open Issues:|
 
-### US04.07.01
 
-As an owner, if I accept a trade both parties will be emailed all trade and item information relevant to the trade, as well owner comments for how to continue on with the trade.
 
 |  UC04.06.01 |   |
 |---|---|
@@ -136,13 +127,6 @@ Notes:|
 Open Issues:|
 
 
-### US04.08.01
-
-As an owner or borrower, I can browse all past and current trades involving me.
-
-### US04.09.01
-
-As an owner or borrower, I can browse all past and current trades involving me as either borrower or owner. I should look at my trades and trades offered to me.
 
 |  UC04.07.01 |   |
 |---|---|
