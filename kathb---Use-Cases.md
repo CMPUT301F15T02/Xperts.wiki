@@ -123,7 +123,7 @@ As an owner or borrower, I can browse all past and current trades involving me a
 |Related Artifacts|US04.08.01, US04.09.01|
 
 ###Unit Tests
-'''
+```
 package com.ualberta.kmbaker.project;
 
 import android.test.ActivityInstrumentationTestCase2;
@@ -221,4 +221,4 @@ public class TradeTest extends ActivityInstrumentationTestCase2 {
         assertNotNull(borrower.browseTrades());
     }
 }
-'''
+```
