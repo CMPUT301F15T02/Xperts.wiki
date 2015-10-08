@@ -1,12 +1,3 @@
-# Inventory
-
-
-### US01.06.01
-As an owner, I want the category for an item to be one of 10 relevant categories for <THINGS>.
-
-###US01.07.01
-As an owner, I want the entry of an item to have minimal required navigation in the user interface. It must be easy to describe an item.
-
 # Friends
 
 ### US02.01.01
