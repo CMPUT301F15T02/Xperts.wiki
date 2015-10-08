@@ -39,7 +39,7 @@ Output:| The system displays the service details
 Normal Execution Path| 1. Owner invokes UCI1
 || 2. Owner tells the system they want to view a service
 || 3. System displays the service on the screen
-Exception Path:|
+Exception Path:| None
 Test|
 
 UCI3||
@@ -50,11 +50,11 @@ Triggering event:| Actor wants to choose if an item is shareable
 Brief description:| Allows user to set an item in their inventor to shareable
 Input:| Owner selects if a service is shareable
 Output:| The system makes the service shareable
-Normal Execution Path|1. UCI3
+Normal Execution Path|1. UCI2
 ||2. Owner tells the system if an item is shareable
 ||3. System updates if a service is shareable or not 
-||4. System displays the updated service
-Exception Path:|
+||4. System displays the updated service to the screen
+Exception Path:| None
 Test|
 
 UCI4||
