@@ -2,7 +2,7 @@
 
 ## Use Cases
 
-| UC06.01.01 |     |
+| UC05.01.01 |     |
 | ---------- | --- |
 | Use case name: | AttachPhotographs |
 | Triggering event: | Actor wants to attach a photo |
@@ -16,6 +16,13 @@
 || 4. User selects a image |
 || 5. System attaches the image to the item |
 | Exception Path : | 4. If Owner doesn't pick an image, revert to before Owner tried to add an image |
+Qualities:| 
+Constraints:| 
+Includes:|
+Extends:|
+Related Artifacts:| US06.01.01
+Notes:|
+Open Issues:|
 
 | US06.02.01 |     |
 | ---------- | --- |
