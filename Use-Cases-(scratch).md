@@ -25,17 +25,17 @@ Test source:|
 
 UCI2||
 |---|---|
-Use case name:| View inventory items
+Use case name:| View inventory service
 Actors:| Owner
-Brief description:| Allows owners to view items in their inventory
-Triggering event:| The owner wants to view each of their inventory items
+Brief description:| Allows owners to view each service in their inventory
+Triggering event:| The owner wants to view each service
 Precondition:|
 Postcondition:|
 Input:| Owner selects to view inventory service
 Output:| The system displays the service
-Normal Execution Path| 1. Owner invokes UCI1 or UCI2
-|| 2. Owner tells the system they want to view an item
-|| 3. System displays the item on the screen
+Normal Execution Path| 1. Owner invokes UCI1
+|| 2. Owner tells the system they want to view a service
+|| 3. System displays the service on the screen
 Exception Path:| 
 Test|
 
