@@ -46,8 +46,8 @@ UCI3||
 |---|---|
 Use case name:| Choose if shareable
 Actors:| Owner
+Brief description:| Allows user to set a service in their inventory to shareable
 Triggering event:| Actor wants to choose if an item is shareable
-Brief description:| Allows user to set an item in their inventor to shareable
 Precondition:| System must display service
 Postcondition:| System must update the service
 Input:| Owner selects if a service is shareable
@@ -79,15 +79,16 @@ UCI5||
 |---|---|
 Use case name:| Delete inventory
 Actors:| Owner
-Brief description:| Allows actor to delete an inventory item
-Triggering event:| Actor wants to delete an inventory item
-Precondition:| Owner tells the system to delete an item
+Brief description:| Allows owner to delete a service
+Triggering event:| Owner wants to delete a service
+Precondition:| Owner must have a service to delete in the inventory
 Postcondition:| System deletes item and shows updated inventory list to user
-Normal Execution Path|1. UC1 or UC2
-||2. Owner tells the system to delete an item
-||3. System deletes the item from the inventory
-||4. System display updated inventory
-Exception Path:|
+Normal Execution Path| 1. UCI2
+|| 2. Owner tells the system to delete an item
+|| 3. System deletes the item from the inventory
+|| 4. System displays updated inventory
+Exception Path:| 3. System unable to delete a service
+4. System displays "Unable to delete service"
 Test|
 
 #Friends
