@@ -3,6 +3,8 @@ Name||
 |---|---|
 EP1:| 1. Server is down
 || 2. System displays "Can't Connect to Server"
+EP2:| 1. No services are found
+|| 2. System displays "No services found"
 
 # Inventory
 
@@ -25,14 +27,14 @@ Test source:|
 
 UCI2||
 |---|---|
-Use case name:| View inventory service
+Use case name:| View an inventory service
 Actors:| Owner
-Brief description:| Allows owners to view each service in their inventory
-Triggering event:| The owner wants to view each service
+Brief description:| Allows owners to view an inventory service
+Triggering event:| The owner wants to view an inventory service
 Precondition:|
 Postcondition:|
-Input:| Owner selects to view inventory service
-Output:| The system displays the service
+Input:| Owner selects to view an inventory service
+Output:| The system displays the service details
 Normal Execution Path| 1. Owner invokes UCI1
 || 2. Owner tells the system they want to view a service
 || 3. System displays the service on the screen
