@@ -9,8 +9,8 @@ Actors:| Owner
 Input:| Owner selects to remove, edit, or add an item to inventory
 Output:| The system displays the inventory.
 Normal Execution Path|1. Actor opens application
-||2.
-||3.
+||2. System loads inventory
+||3. System displays inventory
 Exception Path:|
 Test|
 
