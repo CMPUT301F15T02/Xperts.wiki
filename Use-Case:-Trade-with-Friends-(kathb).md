@@ -25,7 +25,7 @@ Open Issues:|
 
 |  UC04.02.01 |   |
 |---|---|
-|Use Case Name |AcceptOrDeclineTrade   |
+Use Case Name | AcceptOrDeclineTrade   |
 |Actors   | Owner  |
 |Goal   | Owner accepts or declines a trade  |
 |Trigger   | Owner gets notification of trade request  |
