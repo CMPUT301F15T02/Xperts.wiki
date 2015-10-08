@@ -46,10 +46,10 @@ Test|
 
 UC4||
 |---|---|
-Use case name:|
-Triggering event:|
-Brief description:|
-Actors:|
+Use case name:| Choose if shareable
+Triggering event:| Actor wants to choose if an item is shareable
+Brief description:| Allows user to set an item in their inventor to shareable
+Actors:| Owner
 Input:|
 Output:|
 Normal Execution Path|1.
