@@ -41,3 +41,59 @@ Normal Execution Path|1. Owner invokes UC2
 ||3.
 Exception Path:|
 Test|
+
+UC4||
+|---|---|
+Use case name:|
+Triggering event:|
+Brief description:|
+Actors:|
+Input:|
+Output:|
+Normal Execution Path|1.
+||2.
+||3.
+Exception Path:|
+Test|
+
+UC5||
+|---|---|
+Use case name:|
+Triggering event:|
+Brief description:|
+Actors:|
+Input:|
+Output:|
+Normal Execution Path|1.
+||2.
+||3.
+Exception Path:|
+Test|
+
+UC6||
+|---|---|
+Use case name:|
+Triggering event:|
+Brief description:|
+Actors:|
+Input:|
+Output:|
+Normal Execution Path|1.
+||2.
+||3.
+Exception Path:|
+Test|
+
+UC7||
+|---|---|
+Use case name:|
+Triggering event:|
+Brief description:|
+Actors:|
+Input:|
+Output:|
+Normal Execution Path|1.
+||2.
+||3.
+Exception Path:|
+Test|
