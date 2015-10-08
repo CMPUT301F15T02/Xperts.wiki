@@ -124,8 +124,6 @@ As an owner or borrower, I can browse all past and current trades involving me a
 
 ###Unit Tests
 ```
-package com.ualberta.kmbaker.project;
-
 import android.test.ActivityInstrumentationTestCase2;
 
 /**
