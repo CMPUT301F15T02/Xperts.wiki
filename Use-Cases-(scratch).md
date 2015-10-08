@@ -1,4 +1,5 @@
 # Inventory
+
 UCI1||
 |---|---|
 Use case name:| Remove, edit, or add item to inventory
@@ -14,7 +15,7 @@ Normal Execution Path|1. Actor opens application
 ||3. System displays inventory to the screen
 ||4. UCI3
 ||5. UCI4, UCI5, or UCI6
-Exception Path:| 2. Server is down (System displays 
+Exception Path:| 2. Server is down (System displays "Can't connect to server")
 Test Description:| Tests visibility of listview of inventory
 || Tests adding, editing, and deleting service to listview in UI
 Test Source:| 
@@ -25,15 +26,16 @@ Use case name:| View inventory
 Actors:| Owner
 Brief description:| Allows owner to view their current inventory and its details
 Triggering event:| The owner wants to view their inventory and its details
-Precondition:|
-Postcondition:|
+Precondition:| Server must be available
+Postcondition:| System must display inventory
 Input:| Owner tells the system they want to view their inventory
 Output:| Inventory from device memory is loaded on to the screen
 Normal Execution Path|1. Owner tells the system they want to view their inventory
-||2. System loads the inventory from device memory
+||2. System loads the inventory
 ||3. System displays the inventory on the screen
-Exception Path:| None. Inventory is created by default
-Test| N/A
+Exception Path:| Server is down (System displays "Can't connect to server")
+Test Description:| Tests visibility of listview of inventory
+Test source:|
 
 UCI3||
 |---|---|
@@ -43,12 +45,12 @@ Brief description:| Allows owners to view items in their inventory
 Triggering event:| The owner wants to view each of their inventory items
 Precondition:|
 Postcondition:|
-Input:| Owner selects to view inventory items
-Output:| The system displays the inventory.
-Normal Execution Path|1. Owner invokes UC2
+Input:| Owner selects to view inventory service
+Output:| The system displays the service
+Normal Execution Path|1. Owner invokes UCI1 or UCI2
 ||2. Owner tells the system they want to view an item
 ||3. System displays the item on the screen
-Exception Path:|
+Exception Path:| 
 Test|
 
 UCI4||
@@ -57,11 +59,12 @@ Use case name:| Choose if shareable
 Actors:| Owner
 Triggering event:| Actor wants to choose if an item is shareable
 Brief description:| Allows user to set an item in their inventor to shareable
-Input:|
-Output:|
-Normal Execution Path|1.
-||2.
-||3.
+Input:| Owner selects if a service is shareable
+Output:| The system makes the service shareable
+Normal Execution Path|1. UCI3
+||2. Owner tells the system if an item is shareable
+||3. System updates if a service is shareable or not 
+||4. System displays the updated service
 Exception Path:|
 Test|
 
@@ -71,7 +74,7 @@ Use case name:| Edit or modify inventory items
 Actors:| Owner
 Triggering event:| Actor wants to edit or modify an item
 Brief description:| Allows actor to edit or modify an inventory item
-Precondition:| Owner tells system to edit an item
+Precondition:| Owner must have an inventory with items to edit
 Postcondition:| System updates item and displays it to user
 Normal Execution Path|1. UC1 or UC2
 ||2. Owner tells the system they want to edit a specific item
