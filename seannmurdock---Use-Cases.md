@@ -67,6 +67,6 @@ Qualities:|
 Constraints:|
 Includes:|
 Extends:|
-Related Artifacts:| US03.01.01, US03.02.01
+Related Artifacts:| US04.01.01, US04.02.01
 Notes:|
 Open Issues:|
