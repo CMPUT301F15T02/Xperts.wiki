@@ -71,39 +71,39 @@ As an owner, any of my publicly shared items will be browseable / searchable by 
 
 # Trade with Friends
 
-### US03.01.01
+### US04.01.01
 
 As an borrower, I want to offer a trade with a friend. A trade will consist of an item from the owner's inventory and 0 or more items from the borrower's inventory.
 
-### US03.02.01
+### US04.02.01
 
 As an owner, when a borrower offers a trade I will be notified of the trade.
 
-### US03.03.01
+### US04.03.01
 
 As an owner, I can accept or decline a trade.
 
-### US03.04.01
+### US04.04.01
 
 As an owner, upon declining a trade I can offer a counter trade initialized with the items of the declined trade.
 
-### US03.05.01
+### US04.05.01
 
 As a borrower or owner, when composing a trade or counter-trade I can edit the trade.
 
-### US03.06.01
+### US04.06.01
 
 As a borrower, when composing a trade or counter-trade I can delete the trade
 
-### US03.07.01
+### US04.07.01
 
 As an owner, if I accept a trade both parties will be emailed all trade and item information relevant to the trade, as well owner comments for how to continue on with the trade.
 
-### US03.08.01
+### US04.08.01
 
 As an owner or borrower, I can browse all past and current trades involving me.
 
-### US03.09.01
+### US04.09.01
 
 As an owner or borrower, I can browse all past and current trades involving me as either borrower or owner. I should look at my trades and trades offered to me.
 
@@ -112,7 +112,7 @@ As an owner or borrower, I can browse all past and current trades involving me a
 # Photographs of Items
 
 ### US06.01.01
-As a claimant, I want to optionally attach photographs of items to the item. Photos are optional for items.
+As an owner, I want to optionally attach photographs of items to the item. Photos are optional for items.
 
 ### US06.02.01
 As an owner, I want to view any attached photograph for an item.
@@ -123,18 +123,18 @@ As an owner, I want to delete any attached photograph receipt on an item, so tha
 ### US06.04.01
 As a sysadmin, I want each receipt image file to be under 65536 bytes in size.
 
-### US06.04.01
-As a borrower, I want to enable or disable photograph downloads.
+### US06.05.01
+As a borrower, if photo downloads are disabled, I want the option of manually choosing inventory photos to download.
 
 
 
 # Offline Behaviour - will be executed by Huy
 
 ### US09.01.01
-As an owner, I want to make inventory items while offline, and push application and expense information online once I get connectivity.
+As an owner, I want to make inventory items while offline, and push changes once I get connectivity.
 
 ### US09.02.01
-As a borrower, I want to make trades while offline, and push application and expense information online once I get connectivity.
+As a borrower, I want to make trades while offline, and push changes online once I get connectivity.
 
 ### US09.03.01
 As a borrower, I should be able to browse the inventories of friends that I previously looked at. Cache the inventories of the friends.
