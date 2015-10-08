@@ -10,6 +10,14 @@ UC01.04.01 | Choose if shareable
 UC01.05.01 | Edit or modify inventory items
 UC01.06.01 | Delete inventory
 
+### Friends
+Number|Name|Related Stories
+|---|---|---|
+UC02.01.01 | Add Friend | US02.01.01, US02.02.01
+UC02.02.01 | Remove Friend | US02.03.01
+UC02.03.01 | Create new User account | US02.04.01
+UC02.04.01 | View Profile | US02.05.01
+
 ### Browse/Search Inventories of Friends
 Number|Name|Related Stories
 |---|---|---|
@@ -27,5 +35,17 @@ UC04.06.01 | NotifyOfAcceptedTrade | US04.07.01
 UC04.07.01 | BrowseMyTradesAsOwner | US04.08.01, US04.09.01
 UC04.07.02 | BrowseMyTradesAsBorrower | US04.08.01, US04.09.01
 
+### Photographs of Items
+Number|Name|Related Stories
+|---|---|---|
+UC05.01.01 | AttachPhotographs | UC06.01.01
+UC05.02.01 | ViewPhotographs | US06.02.01
+UC05.03.01 | DeletePhotograph | US06.03.01
+UC05.04.01 | ImageSizeLimit | US06.04.01
+UC05.05.01 | ToggleImageDownload | US06.05.01
 
-
+### Offline Behaviour
+Number|Name|Related Stories
+|---|---|---|
+UC06.01.01 | Push changed information (inventories and trades) when connected online | US09.01.01, US09.02.01
+UC06.02.01 | View history inventories | US09.03.01
