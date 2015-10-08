@@ -121,3 +121,104 @@ As an owner or borrower, I can browse all past and current trades involving me a
 | Exceptions    |2. Borrower has no past or current trades.|
 ||2.1 System returns no trades.|
 |Related Artifacts|US04.08.01, US04.09.01|
+
+###Unit Tests
+'''
+package com.ualberta.kmbaker.project;
+
+import android.test.ActivityInstrumentationTestCase2;
+
+/**
+ * Created by kmbaker on 10/8/15.
+ */
+public class TradeTest extends ActivityInstrumentationTestCase2 {
+    public TradeTest() {
+        super(com.ualberta.kmbaker.project.MainActivity.class);
+    }
+    public void testAcceptTrade() {
+        Trade trade = new Trade("Trade name");
+        //trade plumbing (borrower service) for a hair cut (owner service)
+        Service service1 = new Service("plumbing");
+        Service service2 = new Service("haircut");
+        trade.setTrade(service1, service2);
+        User owner = new User();
+        trade.sendNotification(owner);
+        owner.acceptTrade(trade);
+        assertTrue(owner.getAcceptedTrades(trade).contains(trade));
+    }
+
+    public void testDeclineTrade() {
+        Trade trade = new Trade("Trade name");
+        Service service1 = new Service("plumbing");
+        Service service2 = new Service("haircut");
+        trade.setTrade(service1, service2);
+        User owner = new User();
+        trade.sendNotification(owner);
+        owner.declineTrade(trade);
+        assertTrue(owner.getDeclinedTrades().contains(trade));
+    }
+
+    public void testOfferCounterTrade() {
+        Trade trade = new Trade("Trade name");
+        Service service1 = new Service("plumbing");
+        Service service2 = new Service("haircut");
+        trade.setTrade(service1, service2);
+        User owner = new User();
+        trade.sendNotification(owner);
+        owner.declineTrade(trade);
+        owner.offerCounterTrade(trade);
+        //adds lawn mowing to plumbing (borrower's services)
+        Service service3 = new Service("lawn mowing");
+        trade.addBorrowerService(service3);
+        assertTrue(owner.getCounteredTrades().contains(trade));
+        assertEquals(trade.hasBorrowerService(service1), true);
+        assertEquals(trade.hasBorrowerService(service2), true);
+        assertEquals(trade.hasOwnerService(service3), true);
+    }
+
+    public void testEditTrade() {
+        Trade trade = new Trade("Trade name");
+        Service service1 = new Service("plumbing");
+        Service service2 = new Service("haircut");
+        trade.setTrade(service1, service2);
+        Service service3 = new Service("calligraphy");
+        Service service4 = new Service("math tutoring");
+        trade.addBorrowerService(service3);
+        trade.addOwnerService(service4);
+        assertEquals(trade.hasBorrowerService(service3));
+        assertEquals(trade.hasOwnerService(service4));
+    }
+
+    public void testDeleteTrade() {
+        Trade trade = new Trade("Trade name");
+        Service service1 = new Service("plumbing");
+        Service service2 = new Service("haircut");
+        trade.setTrade(service1, service2);
+        trade.deleteTrade();
+        assertNull(trade);
+    }
+
+    public void testNotifyOfAcceptedTrade() {
+        Trade trade = new Trade("Trade name");
+        //trade plumbing (borrower service) for a hair cut (owner service)
+        Service service1 = new Service("plumbing");
+        Service service2 = new Service("haircut");
+        trade.setTrade(service1, service2);
+        User owner = new User();
+        trade.sendNotification(owner);
+        owner.acceptTrade(trade);
+        /* test that email sent to both owner and borrower and owner adds comments on how to continue */
+
+    }
+
+    public void testBrowseMyTradesAsOwner() {
+        User owner = new User();
+        assertNotNull(owner.browseOffers());
+    }
+
+    public void testBrowseMyTradesAsBorrower() {
+        User borrower = new User();
+        assertNotNull(borrower.browseTrades());
+    }
+}
+'''
