@@ -26,6 +26,10 @@ Test|Yes
 ### Pseudo Test
 ```java    
 public class ConfigurationTest extends ActivityInstrumentationTestCase2 implements MyObserver {
+  public ConfigurationTest() {
+    super(MainActivity.class);
+  }
+
   private Boolean listWasChanged;
 
   public void myNotify(MyObservable observable) {
