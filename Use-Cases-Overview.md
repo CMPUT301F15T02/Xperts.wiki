@@ -1,5 +1,3 @@
-#Use Cases Overview
-
 ### Inventory
 Number|Name|Related Stories
 |---|---|---|
