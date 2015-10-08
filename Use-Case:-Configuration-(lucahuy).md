@@ -21,4 +21,31 @@ Post-condition:| User's profile is changed
 Flow:|1. User clicks edit button 
 ||2. User changes his profile
 ||3. User clicks save button
-Test|N/A
+Test|Yes
+
+### Pseudo Test
+```java    
+public class ConfigurationTest extends ActivityInstrumentationTestCase2 implements MyObserver {
+  private Boolean listWasChanged;
+
+  public void myNotify(MyObservable observable) {
+      listWasChanged = Boolean.TRUE;
+  }
+
+  public void testListChange() {
+    UsersList list = new UsersList();
+    // Put an addObserver
+    list.addObserver(this);
+    // Create a test list
+    User user = new User("test"); 
+    list.add(user);
+
+    listWasChanged = Boolean.FALSE;
+    // Change this user 
+    list.get(0).setName("newTest");
+
+    // we should have listWasChanged = True here
+    assertTrue(listWasChanged);
+  }
+}
+```
