@@ -72,12 +72,12 @@ Open Issues:|
 
 UCI4||
 |---|---|
-Use case name:| Edit or modify inventory items
+Use case name:| Edit a service
 Actors:| Owner
-Goal:| Allows actor to edit or modify an inventory item
-Triggering event:| Actor wants to edit or modify an item
+Goal:| Owner wants to edit a service
+Triggering event:| Owner selects to edit a service
 Precondition:| Owner must have an inventory with items to edit
-Postcondition:| System updates item and displays it to user
+Postcondition:| System updates service and displays it to user
 Normal Execution Path|1. UCI2
 ||2. Owner tells the system they want to edit a specific item
 ||3. Owner edits the item
@@ -94,10 +94,10 @@ Open Issues:|
 
 UCI5||
 |---|---|
-Use case name:| Delete inventory
+Use case name:| Delete a service
 Actors:| Owner
-Goal:| Allows owner to delete a service
-Triggering event:| Owner wants to delete a service
+Goal:| Owner wants to delete a service
+Triggering event:| Owner selects to delete a service
 Precondition:| Owner must have a service to delete in the inventory
 Postcondition:| System deletes item and shows updated inventory list to user
 Normal Execution Path| 1. UCI2
@@ -118,14 +118,14 @@ UCI6||
 |---|---|
 Use case name:| Choose service category
 Actors:| Owner
-Goal:| Allows owner to choose the category for a service
-Triggering event:| Owner wants to choose the category for a service
+Goal:| Owner wants to choose the category of a service
+Triggering event:| Owner selects the category for a service
 Precondition:| Owner must have a service to delete in the inventory
-Postcondition:| System deletes item and shows updated inventory list to user
+Postcondition:| System updates service category and displays service
 Normal Execution Path| 1. UCI2
-|| 2. Owner tells the system to delete an item
-|| 3. System deletes the item from the inventory
-|| 4. System displays updated inventory
+|| 2. Owner tells the system to update service category
+|| 3. System updates the category of the service
+|| 4. System displays the updated service
 Exception Path:| 3. System unable to delete a service
 || 4. System displays "Unable to delete service"
 Qualities:|
@@ -140,14 +140,14 @@ UCI7||
 |---|---|
 Use case name:| Describe a service
 Actors:| Owner
-Goal:| Allows owner to choose the category for a service
-Triggering event:| Owner wants to choose the category for a service
-Precondition:| Owner must have a service to delete in the inventory
-Postcondition:| System deletes item and shows updated inventory list to user
+Goal:| Owner wants to describe a service
+Triggering event:| Owner selects to describe a service
+Precondition:| Owner must have a service to describe
+Postcondition:| System displays the service description
 Normal Execution Path| 1. UCI2
-|| 2. Owner tells the system to delete an item
-|| 3. System deletes the item from the inventory
-|| 4. System displays updated inventory
+|| 2. Owner provides the description of service
+|| 3. System updates the description
+|| 4. System displays the services description
 Exception Path:| 3. System unable to delete a service
 || 4. System displays "Unable to delete service"
 Qualities:|
