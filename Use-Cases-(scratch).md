@@ -93,7 +93,7 @@ Test|
 UCF1  ||
 |---|---|
 Use case name:|Add Friend
-Participating Actors:| User
+Actors:| User
 Goal:| User adds a friend to their friend list 
 Trigger:| User chooses the add friend option
 Precondition:| User knows the textual username of the friend they want to add.
@@ -123,7 +123,7 @@ Open Issues:|
 UCF2  ||
 |---|---|
 Use case name:|Remove Friend
-Participating Actors:| User
+Actors:| User
 Goal:| User removes a friend from their friend list 
 Trigger:| User chooses the remove friend option
 Precondition:| User has at least one friend in their friend list
@@ -148,7 +148,7 @@ Open Issues:|
 UCF3  ||
 |---|---|
 Use case name:| Create new User account
-Participating Actors:| User
+Actors:| User
 Goal:| Create a new User in the application database
 Trigger:|User selects the Sign upp button from the main screen
 Precondition:|The User wants to create an account for the application and knows what username they would like to have
@@ -182,7 +182,7 @@ Open Issues:|
 UCF4  ||
 |---|---|
 Use case name:| View Profile
-Participating Actors:| User(1), User(2) 
+Actors:| User(1), User(2) 
 Goal:| View the profile of known User
 Trigger:| User selects the Username of another User
 Precondition:| User is presented with the Username of another User
