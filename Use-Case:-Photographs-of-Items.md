@@ -79,6 +79,13 @@ Open Issues:|
 || 2. Image size is checked by the system |
 || 3. Image is attached |
 | Exception Path : | 2. If the size exceeds the limit of 65536 bytes, the image should be rejected via a message to the Owner sayign "The image size is too large to be attached" |
+Qualities:| 
+Constraints:| 
+Includes:|
+Extends:|
+Related Artifacts:| US06.04.01
+Notes:|
+Open Issues:|
 
 | UC06.05.01 | See US10.01.01 |
 | ---------- | -------------- |
