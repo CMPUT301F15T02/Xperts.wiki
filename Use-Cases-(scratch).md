@@ -34,7 +34,7 @@ UCI2||
 Use case name:| View an inventory service
 Actors:| Owner
 Goal:| Owner wants to view an inventory service
-Triggering event:| The owner wants to view an inventory service
+Triggering event:| The owner selects an inventory service
 Precondition:| System must display inventory
 Postcondition:| System must display service
 Normal Execution Path| 1. Owner invokes UCI1
