@@ -42,8 +42,8 @@ public class BehaviourTest extends ActivityInstrumentationTestCase2 {
 
   public void testHistoryNotEmpty() {
     HistoryList list = new HistoryList();
-    Item item = new Item("test");
-    list.add(item);
+    Service service = new Service("test");
+    list.add(service);
     assertFalse(list.size(), 0);
   }
 }
