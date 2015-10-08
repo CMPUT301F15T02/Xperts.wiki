@@ -40,5 +40,5 @@ Flow|1. Borrower tell system they would like to see their view history
 ||2. System loads cached items from device memory 
 ||3. System displays cached items on the screen
 Exception Path :| 1. There are no cached items
-||1.1 System displays error message "No history found"||
+||2. System displays error message "No history found"||
 Test|N/A
