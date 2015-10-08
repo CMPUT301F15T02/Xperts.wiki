@@ -100,7 +100,7 @@ As an owner or borrower, I can browse all past and current trades involving me.
 ||2. System brings up list of all of User's trades.|
 ||3. User is able to scroll and browse through trades.|
 | Exceptions    |2. User has no past or current trades.|
-||2.1 Systems returns no trades.|
+||2.1 System returns no trades.|
 
 ### US04.09.01
 
@@ -108,11 +108,28 @@ As an owner or borrower, I can browse all past and current trades involving me a
 
 |  UC04.09.01 |   |
 |---|---|
-|Use Case Name ||
-|Actors   ||
-|Goal   ||
-|Trigger   ||
-| Precondition  ||
-| Post Condition  ||
-| Flow ||
-| Exceptions    ||
+|Use Case Name |BrowseMyTradesAsOwner|
+|Actors   |Owner|
+|Goal   |Owner browses all past and current trades offered to them.|
+|Trigger   |Owner chooses Browse My Offers option.|
+| Precondition  |Owner is logged in to their profile.|
+| Post Condition  |Owner can browse all past and current trades offered to them.|
+| Flow |1. Owner selects Browse My Offers option.|
+||2. System loads past and current trades offered to the Owner.|
+||3. Owner can scroll through and browse their trades.|
+| Exceptions    |2. Owner has no past or current offers.|
+||2.1 System returns no trades.|
+
+|  UC04.09.01 |   |
+|---|---|
+|Use Case Name |BrowseMyTradesAsBorrower|
+|Actors   |Borrower|
+|Goal   |Borrower browses all past and current trades.|
+|Trigger   |Borrower chooses Browse My Trades.|
+| Precondition  |Borrower is logged in to their profile.|
+| Post Condition  |Borrower can browse all past and current trades.|
+| Flow |1. Borrower selects Browse My Trades option.|
+||2. System loads the Borrower's past and current trades.|
+||3. Borrower can scroll through and browse their trades.|
+| Exceptions    |2. Borrower has no past or current trades.|
+||2.1 System returns no trades.|
