@@ -9,7 +9,7 @@ Post-condition:| Image is downloaded to storage
 Flow:|1. User clicks on download button
 ||2. Dialog pops up, user confirms Yes or No
 ||3. Toast "Image has been saved" 
-Test|N/A
+Test|Yes
 
 UC 10.01.02||
 |---|---|
