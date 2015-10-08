@@ -39,7 +39,7 @@ Precondition:| System must display inventory
 Postcondition:| System must display service
 Normal Execution Path| 1. Owner invokes UCI1
 || 2. Owner tells the system they want to view a service
-|| 3. System displays the service on the screen
+|| 3. System displays the service to the screen
 Exception Path:| None
 Qualities:|
 Constraints:|
