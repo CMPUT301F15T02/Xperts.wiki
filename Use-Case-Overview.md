@@ -49,3 +49,9 @@ Number|Name|Related Stories
 |---|---|---|
 UC06.01.01 | Push changed information (inventories and trades) when connected online | US09.01.01, US09.02.01
 UC06.02.01 | View history inventories | US09.03.01
+
+### Configuration
+Number|Name|Related Stories
+|---|---|---|
+UC07.01.01 | Download image | US10.01.01
+UC07.02.01 | Edit profile | US10.02.01
