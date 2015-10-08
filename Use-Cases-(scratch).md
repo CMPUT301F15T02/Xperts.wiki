@@ -48,6 +48,8 @@ Use case name:| Choose if shareable
 Actors:| Owner
 Triggering event:| Actor wants to choose if an item is shareable
 Brief description:| Allows user to set an item in their inventor to shareable
+Precondition: System must display service
+Postcondition: System must update the service
 Input:| Owner selects if a service is shareable
 Output:| The system makes the service shareable
 Normal Execution Path|1. UCI2
@@ -61,16 +63,16 @@ UCI4||
 |---|---|
 Use case name:| Edit or modify inventory items
 Actors:| Owner
-Triggering event:| Actor wants to edit or modify an item
 Brief description:| Allows actor to edit or modify an inventory item
+Triggering event:| Actor wants to edit or modify an item
 Precondition:| Owner must have an inventory with items to edit
 Postcondition:| System updates item and displays it to user
-Normal Execution Path|1. UC1 or UC2
+Normal Execution Path|1. UCI2
 ||2. Owner tells the system they want to edit a specific item
 ||3. Owner edits the item
-||4. System updates the item in memory
-||5. System displays the item on screen
-Exception Path:|
+||4. System updates the service
+||5. System displays the service to the screen
+Exception Path:| None
 Test|
 
 UCI5||
