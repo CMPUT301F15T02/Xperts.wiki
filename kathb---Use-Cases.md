@@ -53,6 +53,18 @@ As a borrower or owner, when composing a trade or counter-trade I can edit the t
 
 As a borrower, when composing a trade or counter-trade I can delete the trade
 
+|  UC03.06.01 |   |
+|---|---|
+|Use Case Name |DeleteTrade|
+|Actors   |Borrower|
+|Goal   |Borrower deletes trade or counter trade|
+|Trigger   |Borrower chooses delete trade|
+| Precondition  |Borrower has initiated a trade and wants to delete it|
+| Post Condition  |Trade or counter trade is deleted|
+| Flow |1. Borrower initiates trade.|
+||2. Borrower selects delete trade.|
+||3. System updates to delete trade.|
+| Exceptions    ||
 ### US03.07.01
 
 As an owner, if I accept a trade both parties will be emailed all trade and item information relevant to the trade, as well owner comments for how to continue on with the trade.
