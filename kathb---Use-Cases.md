@@ -1,9 +1,9 @@
 # Trade with Friends
-### US03.03.01
+### US04.03.01
 
 As an owner, I can accept or decline a trade.
 
-|  UC03.03.01 |   |
+|  UC04.03.01 |   |
 |---|---|
 |Use Case Name |AcceptOrDeclineTrade   |
 |Actors   | Owner  |
@@ -16,11 +16,11 @@ As an owner, I can accept or decline a trade.
 ||3. Owner accepts or declines request.|
 | Exceptions    |   |
 
-### US03.04.01
+### US04.04.01
 
 As an owner, upon declining a trade I can offer a counter trade initialized with the items of the declined trade.
 
-|  UC03.04.01 |   |
+|  UC04.04.01 |   |
 |---|---|
 |Use Case Name |OfferCounterTrade|
 |Actors   |Owner|
@@ -32,11 +32,11 @@ As an owner, upon declining a trade I can offer a counter trade initialized with
 ||2. Owner offers counter trade.|
 | Exceptions    ||
 
-### US03.05.01
+### US04.05.01
 
 As a borrower or owner, when composing a trade or counter-trade I can edit the trade.
 
-|  UC03.05.01 |   |
+|  UC04.05.01 |   |
 |---|---|
 |Use Case Name |EditTrade|
 |Actors   |Owner, Borrower|
@@ -49,11 +49,11 @@ As a borrower or owner, when composing a trade or counter-trade I can edit the t
 ||3. System reflects changes to trade|
 | Exceptions    ||
 
-### US03.06.01
+### US04.06.01
 
 As a borrower, when composing a trade or counter-trade I can delete the trade
 
-|  UC03.06.01 |   |
+|  UC04.06.01 |   |
 |---|---|
 |Use Case Name |DeleteTrade|
 |Actors   |Borrower|
@@ -65,11 +65,12 @@ As a borrower, when composing a trade or counter-trade I can delete the trade
 ||2. Borrower selects delete trade.|
 ||3. System updates to delete trade.|
 | Exceptions    ||
-### US03.07.01
+
+### US04.07.01
 
 As an owner, if I accept a trade both parties will be emailed all trade and item information relevant to the trade, as well owner comments for how to continue on with the trade.
 
-|  UC03.07.01 |   |
+|  UC04.07.01 |   |
 |---|---|
 |Use Case Name |NotifyOfAcceptedTrade|
 |Actors   |Owner, Borrower|
@@ -83,10 +84,35 @@ As an owner, if I accept a trade both parties will be emailed all trade and item
 | Exceptions    ||
 
 
-### US03.08.01
+### US04.08.01
 
 As an owner or borrower, I can browse all past and current trades involving me.
 
-### US03.09.01
+|  UC04.08.01 |   |
+|---|---|
+|Use Case Name |BrowseMyTrades|
+|Actors   |User|
+|Goal   |User browses all their past and current trades.|
+|Trigger   |User chooses the Browse My Trades option|
+| Precondition  |User is logged in to their profile|
+| Post Condition  |User can browse all their past and current trades.|
+| Flow |1. User selects Browse My Trades option.|
+||2. System brings up list of all of User's trades.|
+||3. User is able to scroll and browse through trades.|
+| Exceptions    |2. User has no past or current trades.|
+||2.1 Systems returns no trades.|
+
+### US04.09.01
 
 As an owner or borrower, I can browse all past and current trades involving me as either borrower or owner. I should look at my trades and trades offered to me.
+
+|  UC04.09.01 |   |
+|---|---|
+|Use Case Name ||
+|Actors   ||
+|Goal   ||
+|Trigger   ||
+| Precondition  ||
+| Post Condition  ||
+| Flow ||
+| Exceptions    ||
