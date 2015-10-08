@@ -30,6 +30,12 @@ public class ConfigurationTest extends ActivityInstrumentationTestCase2 implemen
     super(MainActivity.class);
   }
 
+  public void testDownloaded() {
+    Boolean imageDownloaded = Boolean.FALSE;
+    downloadImage(imageUrl);
+    assertTrue(imageDownloaded);
+  }
+
   private Boolean listWasChanged;
 
   public void myNotify(MyObservable observable) {
