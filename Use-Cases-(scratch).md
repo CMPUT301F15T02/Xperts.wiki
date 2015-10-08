@@ -33,40 +33,48 @@ UCI2||
 |---|---|
 Use case name:| View an inventory service
 Actors:| Owner
-Brief description:| Allows owners to view an inventory service
+Goal:| Allows owners to view an inventory service
 Triggering event:| The owner wants to view an inventory service
 Precondition:| System must display inventory
 Postcondition:| System must display service
-Input:| Owner selects to view an inventory service
-Output:| The system displays the service details
 Normal Execution Path| 1. Owner invokes UCI1
 || 2. Owner tells the system they want to view a service
 || 3. System displays the service on the screen
 Exception Path:| None
-Test|
+Qualities:|
+Constraints:|
+Includes:|
+Extends:|
+Related Artifacts:|
+Notes:|
+Open Issues:|
 
 UCI3||
 |---|---|
 Use case name:| Choose if shareable
 Actors:| Owner
-Brief description:| Allows user to set a service in their inventory to shareable
+Goal:| Allows user to set a service in their inventory to shareable
 Triggering event:| Actor wants to choose if an item is shareable
 Precondition:| System must display service
 Postcondition:| System must update the service
-Input:| Owner selects if a service is shareable
-Output:| The system makes the service shareable
 Normal Execution Path|1. UCI2
 ||2. Owner tells the system if an item is shareable
 ||3. System updates if a service is shareable or not 
 ||4. System displays the updated service to the screen
 Exception Path:| None
-Test|
+Qualities:|
+Constraints:|
+Includes:|
+Extends:|
+Related Artifacts:|
+Notes:|
+Open Issues:|
 
 UCI4||
 |---|---|
 Use case name:| Edit or modify inventory items
 Actors:| Owner
-Brief description:| Allows actor to edit or modify an inventory item
+Goal:| Allows actor to edit or modify an inventory item
 Triggering event:| Actor wants to edit or modify an item
 Precondition:| Owner must have an inventory with items to edit
 Postcondition:| System updates item and displays it to user
@@ -76,13 +84,19 @@ Normal Execution Path|1. UCI2
 ||4. System updates the service
 ||5. System displays the service to the screen
 Exception Path:| None
-Test|
+Qualities:|
+Constraints:|
+Includes:|
+Extends:|
+Related Artifacts:|
+Notes:|
+Open Issues:|
 
 UCI5||
 |---|---|
 Use case name:| Delete inventory
 Actors:| Owner
-Brief description:| Allows owner to delete a service
+Goal:| Allows owner to delete a service
 Triggering event:| Owner wants to delete a service
 Precondition:| Owner must have a service to delete in the inventory
 Postcondition:| System deletes item and shows updated inventory list to user
@@ -92,13 +106,19 @@ Normal Execution Path| 1. UCI2
 || 4. System displays updated inventory
 Exception Path:| 3. System unable to delete a service
 || 4. System displays "Unable to delete service"
-Test|
+Qualities:|
+Constraints:|
+Includes:|
+Extends:|
+Related Artifacts:|
+Notes:|
+Open Issues:|
 
 UCI6||
 |---|---|
 Use case name:| Choose service category
 Actors:| Owner
-Brief description:| Allows owner to choose the category for a service
+Goal:| Allows owner to choose the category for a service
 Triggering event:| Owner wants to choose the category for a service
 Precondition:| Owner must have a service to delete in the inventory
 Postcondition:| System deletes item and shows updated inventory list to user
