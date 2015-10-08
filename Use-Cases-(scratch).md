@@ -1,8 +1,8 @@
 # Exception Paths
 Name||
 |---|---|
-EP1:|1. Server is down
-||2. System displays "Can't Connect to Server"
+EP1:| 1. Server is down
+|| 2. System displays "Can't Connect to Server"
 
 # Inventory
 
@@ -16,10 +16,10 @@ Precondition:| Server must be available
 Postcondition:| System must display inventory
 Input:| Owner tells the system they want to view their inventory
 Output:| Inventory from device memory is loaded on to the screen
-Normal Execution Path|1. Owner tells the system they want to view their inventory
-||2. System loads the inventory
-||3. System displays the inventory on the screen
-Exception Path:| Server is down (System displays "Can't connect to server")
+Normal Execution Path| 1. Owner tells the system they want to view their inventory
+|| 2. System loads the inventory
+|| 3. System displays the inventory on the screen
+Exception Path:| EP1
 Test Description:| Tests visibility of listview of inventory
 Test source:|
 
@@ -33,9 +33,9 @@ Precondition:|
 Postcondition:|
 Input:| Owner selects to view inventory service
 Output:| The system displays the service
-Normal Execution Path|1. Owner invokes UCI1 or UCI2
-||2. Owner tells the system they want to view an item
-||3. System displays the item on the screen
+Normal Execution Path| 1. Owner invokes UCI1 or UCI2
+|| 2. Owner tells the system they want to view an item
+|| 3. System displays the item on the screen
 Exception Path:| 
 Test|
 
