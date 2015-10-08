@@ -3,8 +3,8 @@ Name||
 |---|---|
 EP1:| 1. Server is down
 || 2. System displays "Can't Connect to Server"
-EP2:| 1. No services are found
-|| 2. System displays "Add a service"
+EP2:| 1. No services in inventory
+|| 2. System displays empty inventory "Add a service"
 
 # Inventory
 
@@ -12,19 +12,22 @@ UCI1||
 |---|---|
 Use case name:| View inventory
 Actors:| Owner
-Brief description:| Allows owner to view their current inventory and its details
+Goal:| Allows owner to view their current inventory and its details
 Triggering event:| The owner wants to view their inventory and its details
 Precondition:| Server must be available
 Postcondition:| System must display inventory
-Input:| Owner tells the system they want to view their inventory
-Output:| Inventory from device memory is loaded on to the screen
 Normal Execution Path| 1. Owner tells the system they want to view their inventory
 || 2. System loads the inventory
 || 3. System displays the inventory on the screen
 Exception Path:| 2. EP1
 || 3. EP2
-Test Description:| Tests visibility of listview of inventory
-Test source:|
+Qualities:|
+Constraints:|
+Includes:|
+Extends:|
+Related Artifacts:|
+Notes:|
+Open Issues:|
 
 UCI2||
 |---|---|
@@ -88,7 +91,23 @@ Normal Execution Path| 1. UCI2
 || 3. System deletes the item from the inventory
 || 4. System displays updated inventory
 Exception Path:| 3. System unable to delete a service
-4. System displays "Unable to delete service"
+|| 4. System displays "Unable to delete service"
+Test|
+
+UCI6||
+|---|---|
+Use case name:| Choose service category
+Actors:| Owner
+Brief description:| Allows owner to choose the category for a service
+Triggering event:| Owner wants to choose the category for a service
+Precondition:| Owner must have a service to delete in the inventory
+Postcondition:| System deletes item and shows updated inventory list to user
+Normal Execution Path| 1. UCI2
+|| 2. Owner tells the system to delete an item
+|| 3. System deletes the item from the inventory
+|| 4. System displays updated inventory
+Exception Path:| 3. System unable to delete a service
+|| 4. System displays "Unable to delete service"
 Test|
 
 #Friends
