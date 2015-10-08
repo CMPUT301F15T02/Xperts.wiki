@@ -1,5 +1,5 @@
 # Browse/Search Inventories of Friends
-UCBS1 ||
+UC03.01.01 ||
 |---|---|
 Use case name:| Service Search
 Participating Actors:| User
