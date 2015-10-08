@@ -24,7 +24,7 @@ Related Artifacts:| US06.01.01
 Notes:|
 Open Issues:|
 
-| US06.02.01 |     |
+| UC05.02.01 |     |
 | ---------- | --- |
 | Use case name: | ViewPhotographs |
 | Triggering event: | Actor wants to view attached photos their item |
@@ -38,8 +38,15 @@ Open Issues:|
 || 4. Owner tells the system they want to view the attached images |
 || 5. System presents the images to the Owner |
 | Exception Path : | 4. If there are no attached images, the method of requesting the images is disabled. Nothing should happen |
+Qualities:| 
+Constraints:| 
+Includes:|
+Extends:|
+Related Artifacts:| US06.02.01
+Notes:|
+Open Issues:|
 
-| US06.03.01 |     |
+| UC05.03.01 |     |
 | ---------- | --- |
 | Use case name: | DeletePhotograph |
 | Triggering event: | Actor wants to delete an attached photo from an item |
@@ -52,8 +59,15 @@ Open Issues:|
 || 3. Owner views the images attached to the item (US06.02.01) |
 || 4. Owner deletes an image |
 | Exception Path : | None |
+Qualities:| 
+Constraints:| 
+Includes:|
+Extends:|
+Related Artifacts:| US06.03.01
+Notes:|
+Open Issues:|
 
-| US06.04.01 |     |
+| UC05.04.01 |     |
 | ---------- | --- |
 | Use case name: | ImageSizeLimit |
 | Triggering event: | Owner attaches an image to an item |
@@ -66,7 +80,7 @@ Open Issues:|
 || 3. Image is attached |
 | Exception Path : | 2. If the size exceeds the limit of 65536 bytes, the image should be rejected via a message to the Owner sayign "The image size is too large to be attached" |
 
-| US06.05.01 | See US10.01.01 |
+| UC06.05.01 | See US10.01.01 |
 | ---------- | -------------- |
 | Use case name: | ToggleImageDownload |
 | Triggering event: | Actor tells the system to either allow or disallow image downloading |
@@ -78,7 +92,13 @@ Open Issues:|
 || 2. Borrower toggles the switch to allow or disallow image downloading |
 || 3. Systems responds accordingly |
 | Exception Path : | None |
-
+Qualities:| 
+Constraints:| 
+Includes:|
+Extends:|
+Related Artifacts:| US06.05.01
+Notes:|
+Open Issues:|
 
 # Tests
 
