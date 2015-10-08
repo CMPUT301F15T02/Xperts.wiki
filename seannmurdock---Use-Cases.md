@@ -48,10 +48,26 @@ As an borrower, I want to search/browse the inventories of my friends by textual
 As an owner, any of my publicly shared items will be browseable / searchable by my friends.
 
 #Trade with Friends
-###US03.01.01
-
-As an borrower, I want to offer a trade with a friend. A trade will consist of an item from the owner's inventory and 0 or more items from the borrower's inventory.
-
-###US03.02.01
-
-As an owner, when a borrower offers a trade I will be notified of the trade.
+# Trade with Friends
+ UCTF1 ||
+|---|---|
+Use case name:| Offer a trade
+Participating Actors:| Borrower, Owner
+Goal:| Create a trade event
+Trigger:| Borrower presses the trade button
+Precondition:| Borrower knows which item it wants to make an offer for
+Postcondition:| Owner is notified of a pending trade request
+Basic Flow|1. Borrower selects a Service they would like to trade for
+||2. System asks the Borrower what service (if any) they will offer
+||3. Borrower selects the Services they are offering
+||4. System asks Borrower to confirm the trade
+||5. Borrower confirms trade details
+||6. System creates a new trade and notifies the Owner of the pending trade
+Exceptions|
+Qualities:|
+Constraints:|
+Includes:|
+Extends:|
+Related Artifacts:| US03.01.01, US03.02.01
+Notes:|
+Open Issues:|
