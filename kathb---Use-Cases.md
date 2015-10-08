@@ -3,6 +3,19 @@
 
 As an owner, I can accept or decline a trade.
 
+|  UC03.03.01 |   |
+|---|---|
+|Use Case Name |AcceptOrDeclineTrade   |
+|Actors   | Owner, Trader  |
+|Goal   | Owner accepts or declines a trade  |
+|Trigger   | Owner gets notification of trade request  |
+| Precondition  | Owner knows what services are involved in the trade. Owner knows if they want to accept or decline the trade.  |
+| Post Condition  | Owner successfully accepts or declines a trade and Trader gets a notification.  |
+| Flow | 1. System sends notification of trade request to Owner.  |
+||2. Owner gets notification.|
+||3. Owner accepts or declines request.|
+| Exceptions    | 2.1 Owner may offer counter trade - see UC03.04.01    |
+
 ### US03.04.01
 
 As an owner, upon declining a trade I can offer a counter trade initialized with the items of the declined trade.
