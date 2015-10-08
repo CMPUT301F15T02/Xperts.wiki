@@ -1,5 +1,6 @@
 # Inventory
 
+Revisions: Oct 11 - Updated user stories to reflect changes on eClass
 
 ###  US01.01.01
 
