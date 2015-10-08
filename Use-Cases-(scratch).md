@@ -2,26 +2,6 @@
 
 UCI1||
 |---|---|
-Use case name:| Remove, edit, or add item to inventory
-Actors:| Owner
-Brief Description:| Allows owner to remove, edit, or add a service to their inventory
-Triggering event:| The owner wants to remove, edit, or add a service to their inventory
-Precondition:| Server must be available
-Postcondition:| System must display updated inventory
-Input:| Owner selects to remove, edit, or add an item to inventory
-Output:| The system displays the inventory
-Normal Execution Path|1. Actor opens application
-||2. System loads the inventory
-||3. System displays inventory to the screen
-||4. UCI3
-||5. UCI4, UCI5, or UCI6
-Exception Path:| 2. Server is down (System displays "Can't connect to server")
-Test Description:| Tests visibility of listview of inventory
-|| Tests adding, editing, and deleting service to listview in UI
-Test Source:| 
-
-UCI2||
-|---|---|
 Use case name:| View inventory
 Actors:| Owner
 Brief description:| Allows owner to view their current inventory and its details
@@ -37,7 +17,7 @@ Exception Path:| Server is down (System displays "Can't connect to server")
 Test Description:| Tests visibility of listview of inventory
 Test source:|
 
-UCI3||
+UCI2||
 |---|---|
 Use case name:| View inventory items
 Actors:| Owner
@@ -53,7 +33,7 @@ Normal Execution Path|1. Owner invokes UCI1 or UCI2
 Exception Path:| 
 Test|
 
-UCI4||
+UCI3||
 |---|---|
 Use case name:| Choose if shareable
 Actors:| Owner
@@ -68,7 +48,7 @@ Normal Execution Path|1. UCI3
 Exception Path:|
 Test|
 
-UCI5||
+UCI4||
 |---|---|
 Use case name:| Edit or modify inventory items
 Actors:| Owner
@@ -84,7 +64,7 @@ Normal Execution Path|1. UC1 or UC2
 Exception Path:|
 Test|
 
-UCI6||
+UCI5||
 |---|---|
 Use case name:| Delete inventory
 Actors:| Owner
@@ -100,6 +80,7 @@ Exception Path:|
 Test|
 
 #Friends
+
 UCF1  ||
 |---|---|
 Use case name:|Add Friend
