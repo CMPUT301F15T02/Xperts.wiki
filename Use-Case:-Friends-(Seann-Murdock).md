@@ -1,5 +1,5 @@
 #Friends
-UCF1  ||
+UC02.01.01  ||
 |---|---|
 Use case name:|Add Friend
 Participating Actors:| User
@@ -29,7 +29,7 @@ Related Artifacts:| US02.01.01, US02.02.01
 Notes:| Perhaps we should add the ability to add a friend directly from a User's profile.
 Open Issues:|
 
-UCF2  ||
+UC02.02.01  ||
 |---|---|
 Use case name:|Remove Friend
 Participating Actors:| User
@@ -54,7 +54,7 @@ Related Artifacts:| US02.03.01
 Notes:| Perhaps we should add the ability to remove a friend directly from a User's profile.
 Open Issues:|
 
-UCF3  ||
+UC02.03.01  ||
 |---|---|
 Use case name:| Create new User account
 Participating Actors:| User
@@ -88,7 +88,7 @@ Related Artifacts:|US02.04.01
 Notes:|
 Open Issues:|
 
-UCF4  ||
+UC02.04.01  ||
 |---|---|
 Use case name:| View Profile
 Participating Actors:| User(1), User(2) 
