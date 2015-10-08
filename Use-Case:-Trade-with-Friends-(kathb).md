@@ -47,7 +47,7 @@ Open Issues:|
 
 As an owner, upon declining a trade I can offer a counter trade initialized with the items of the declined trade.
 
-|  UC04.04.01 |   |
+|  UC04.03.01 |   |
 |---|---|
 |Use Case Name |OfferCounterTrade|
 |Actors   |Owner|
@@ -55,15 +55,19 @@ As an owner, upon declining a trade I can offer a counter trade initialized with
 |Trigger   |Owner declines trade|
 | Precondition  |Owner declines trade but wants a better trade involving the same services.|
 | Post Condition  |Owner will have offered counter trade involving the same services and more|
-| Flow |1. Owner declines trade.|
+| Basic Flow |1. Owner declines trade.|
 ||2. Owner offers counter trade.|
-| Exceptions    ||
+Exceptions|
+Qualities:|
+Constraints:|
+Includes:|
+Extends:|
+Related Artifacts:| US04.04.01
+Notes:|
+Open Issues:|
 
-### US04.05.01
 
-As a borrower or owner, when composing a trade or counter-trade I can edit the trade.
-
-|  UC04.05.01 |   |
+|  UC04.04.01 |   |
 |---|---|
 |Use Case Name |EditTrade|
 |Actors   |Owner, Borrower|
@@ -74,13 +78,20 @@ As a borrower or owner, when composing a trade or counter-trade I can edit the t
 | Flow |1. Owner or Borrower chooses to edit a trade.|
 ||2. Owner or Borrower makes changes to trade.|
 ||3. System reflects changes to trade|
-| Exceptions    ||
+Exceptions|
+Qualities:|
+Constraints:|
+Includes:|
+Extends:|
+Related Artifacts:| US04.05.01
+Notes:|
+Open Issues:|
 
 ### US04.06.01
 
 As a borrower, when composing a trade or counter-trade I can delete the trade
 
-|  UC04.06.01 |   |
+|  UC04.05.01 |   |
 |---|---|
 |Use Case Name |DeleteTrade|
 |Actors   |Borrower|
@@ -91,13 +102,20 @@ As a borrower, when composing a trade or counter-trade I can delete the trade
 | Flow |1. Borrower initiates trade.|
 ||2. Borrower selects delete trade.|
 ||3. System updates to delete trade.|
-| Exceptions    ||
+Exceptions|
+Qualities:|
+Constraints:|
+Includes:|
+Extends:|
+Related Artifacts:| US04.06.01
+Notes:|
+Open Issues:|
 
 ### US04.07.01
 
 As an owner, if I accept a trade both parties will be emailed all trade and item information relevant to the trade, as well owner comments for how to continue on with the trade.
 
-|  UC04.07.01 |   |
+|  UC04.06.01 |   |
 |---|---|
 |Use Case Name |NotifyOfAcceptedTrade|
 |Actors   |Owner, Borrower|
@@ -108,7 +126,14 @@ As an owner, if I accept a trade both parties will be emailed all trade and item
 | Flow |1. Owner accepts trade.|
 ||2. Owner writes comments on when, where, and how trade will happen.|
 ||3. System emails Owner and Borrower with this information.|
-| Exceptions    ||
+Exceptions|
+Qualities:|
+Constraints:|
+Includes:|
+Extends:|
+Related Artifacts:| US04.07.01
+Notes:|
+Open Issues:|
 
 
 ### US04.08.01
@@ -119,7 +144,7 @@ As an owner or borrower, I can browse all past and current trades involving me.
 
 As an owner or borrower, I can browse all past and current trades involving me as either borrower or owner. I should look at my trades and trades offered to me.
 
-|  UC04.09.01 |   |
+|  UC04.07.01 |   |
 |---|---|
 |Use Case Name |BrowseMyTradesAsOwner|
 |Actors   |Owner|
@@ -132,9 +157,15 @@ As an owner or borrower, I can browse all past and current trades involving me a
 ||3. Owner can scroll through and browse their trades.|
 | Exceptions    |2. Owner has no past or current offers.|
 ||2.1 System returns no trades.|
-|Related Artifacts|US04.08.01, US04.09.01|
+Qualities:|
+Constraints:|
+Includes:|
+Extends:|
+Related Artifacts:| US04.08.01, US04.09.01
+Notes:|
+Open Issues:|
 
-|  UC04.09.01 |   |
+|  UC04.07.02 |   |
 |---|---|
 |Use Case Name |BrowseMyTradesAsBorrower|
 |Actors   |Borrower|
@@ -147,7 +178,13 @@ As an owner or borrower, I can browse all past and current trades involving me a
 ||3. Borrower can scroll through and browse their trades.|
 | Exceptions    |2. Borrower has no past or current trades.|
 ||2.1 System returns no trades.|
-|Related Artifacts|US04.08.01, US04.09.01|
+Qualities:|
+Constraints:|
+Includes:|
+Extends:|
+Related Artifacts:| US04.08.01, US04.09.01
+Notes:|
+Open Issues:|
 
 ###Unit Tests
 ```
