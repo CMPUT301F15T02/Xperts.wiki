@@ -37,7 +37,7 @@ public class ConfigurationTest extends ActivityInstrumentationTestCase2 implemen
   }
 
   public void testListChange() {
-    UsersList list = new UsersList();
+    ArrayList<User> list = new ArrayList<>();
     // Put an addObserver
     list.addObserver(this);
     // Create a test list
