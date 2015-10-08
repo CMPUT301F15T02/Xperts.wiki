@@ -38,13 +38,15 @@ As a borrower or owner, when composing a trade or counter-trade I can edit the t
 
 |  UC03.05.01 |   |
 |---|---|
-|Use Case Name ||
-|Actors   ||
-|Goal   ||
-|Trigger   ||
-| Precondition  ||
-| Post Condition  ||
-| Flow ||
+|Use Case Name |EditTrade|
+|Actors   |Owner, Borrower|
+|Goal   |Edit a trade or counter trade when being composed|
+|Trigger   |Owner or Borrower chooses edit trade when composing a trade or counter trade.|
+| Precondition  |A trade or counter trade is being composed|
+| Post Condition  |The trade or counter trade is edited.|
+| Flow |1. Owner or Borrower chooses to edit a trade.|
+||2. Owner or Borrower makes changes to trade.|
+||3. System reflects changes to trade|
 | Exceptions    ||
 
 ### US03.06.01
