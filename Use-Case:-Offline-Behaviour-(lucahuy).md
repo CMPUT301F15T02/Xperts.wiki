@@ -43,8 +43,8 @@ public class BehaviourTest extends ActivityInstrumentationTestCase2 {
   public void testHistoryNotEmpty() {
     ArrayList<Service> historyList = new HistoryList();
     Service service = new Service("test");
-    list.add(service);
-    assertFalse(list.size(), 0);
+    historyList.add(service);
+    assertFalse(historyList.size(), 0);
   }
 }
 ```
