@@ -48,8 +48,8 @@ Use case name:| Choose if shareable
 Actors:| Owner
 Triggering event:| Actor wants to choose if an item is shareable
 Brief description:| Allows user to set an item in their inventor to shareable
-Precondition: System must display service
-Postcondition: System must update the service
+Precondition:| System must display service
+Postcondition:| System must update the service
 Input:| Owner selects if a service is shareable
 Output:| The system makes the service shareable
 Normal Execution Path|1. UCI2
