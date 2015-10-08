@@ -11,22 +11,6 @@ Flow|1. User makes inventory items and trades stored locally, until connection t
 Exception Path :| None. If no connection to Server, data is stored locally, by default
 Test|Yes
 
-### Pseudo Test
-```java    
-public class ConnectionBehaviourTest extends ActivityInstrumentationTestCase2 {
-  public ConnectionBehaviourTest() {
-    super(MainActivity.class);
-  }
-
-  public void testIsOnline() {
-    // Code from @gar - http://stackoverflow.com/a/4009133/4451066
-    ConnectivityManager cm = (ConnectivityManager) getSystemService(Context.CONNECTIVITY_SERVICE);
-    NetworkInfo netInfo = cm.getActiveNetworkInfo();
- 
-    assertTrue(netInfo != null && netInfo.isConnectedOrConnecting());
-  }
-}
-```  
 UC 09.03.01||
 |---|---|
 Use case name:|View history inventories
@@ -39,4 +23,28 @@ Flow|1. Borrower tell system they would like to see their view history
 ||3. System displays cached items on the screen
 Exception Path :| 1. There are no cached items
 ||2. System displays error message "No history found"||
-Test|N/A
+Test|Yes
+
+### Pseudo Test
+```java    
+public class BehaviourTest extends ActivityInstrumentationTestCase2 {
+  public BehaviourTest() {
+    super(MainActivity.class);
+  }
+
+  public void testIsOnline() {
+    // Code from @gar - http://stackoverflow.com/a/4009133/4451066
+    ConnectivityManager cm = (ConnectivityManager) getSystemService(Context.CONNECTIVITY_SERVICE);
+    NetworkInfo netInfo = cm.getActiveNetworkInfo();
+ 
+    assertTrue(netInfo != null && netInfo.isConnectedOrConnecting());
+  }
+
+  public void testHistoryNotEmpty() {
+    HistoryList list = new HistoryList();
+    Item item = new Item("test");
+    list.add(item);
+    assertFalse(list.size(), 0);
+  }
+}
+```
