@@ -12,8 +12,8 @@ UCI1||
 |---|---|
 Use case name:| View inventory
 Actors:| Owner
-Goal:| Allows owner to view their current inventory and its details
-Triggering event:| The owner wants to view their inventory and its details
+Goal:| Owner wants to view their current inventory and its details
+Triggering event:| Owner selects their inventory
 Precondition:| Server must be available
 Postcondition:| System must display inventory
 Normal Execution Path| 1. Owner tells the system they want to view their inventory
