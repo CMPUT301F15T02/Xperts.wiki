@@ -47,7 +47,6 @@ As an borrower, I want to search/browse the inventories of my friends by textual
 
 As an owner, any of my publicly shared items will be browseable / searchable by my friends.
 
-#Trade with Friends
 # Trade with Friends
  UCTF1 ||
 |---|---|
