@@ -32,12 +32,23 @@ public class BehaviourTest extends ActivityInstrumentationTestCase2 {
     super(MainActivity.class);
   }
 
-  public void testIsOnline() {
-    // Code from @gar - http://stackoverflow.com/a/4009133/4451066
-    ConnectivityManager cm = (ConnectivityManager) getSystemService(Context.CONNECTIVITY_SERVICE);
-    NetworkInfo netInfo = cm.getActiveNetworkInfo();
+  public void testPushToServer() {
+    ArrayList<Service> services = new ArrayList<>();
+    
+    // User make inventories
+    Service service = new Service("test");
+    services.add(service);
+    pushToServer(services);
+
+    // User changes his inventory
+    service = new Service("newTest");
+    services.add(service);
+    pushToServer(services);
  
-    assertTrue(netInfo != null && netInfo.isConnectedOrConnecting());
+    // Retrieve from server
+    ArrayList<Service> servicesServer = pullFromServer();
+
+    assertSame(servicesServer.get(servicesServer.size()-1), service);
   }
 
   public void testHistoryNotEmpty() {
