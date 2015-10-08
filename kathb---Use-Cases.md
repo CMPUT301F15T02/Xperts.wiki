@@ -88,20 +88,6 @@ As an owner, if I accept a trade both parties will be emailed all trade and item
 
 As an owner or borrower, I can browse all past and current trades involving me.
 
-|  UC04.08.01 |   |
-|---|---|
-|Use Case Name |BrowseMyTrades|
-|Actors   |User|
-|Goal   |User browses all their past and current trades.|
-|Trigger   |User chooses the Browse My Trades option|
-| Precondition  |User is logged in to their profile|
-| Post Condition  |User can browse all their past and current trades.|
-| Flow |1. User selects Browse My Trades option.|
-||2. System brings up list of all of User's trades.|
-||3. User is able to scroll and browse through trades.|
-| Exceptions    |2. User has no past or current trades.|
-||2.1 System returns no trades.|
-
 ### US04.09.01
 
 As an owner or borrower, I can browse all past and current trades involving me as either borrower or owner. I should look at my trades and trades offered to me.
@@ -119,6 +105,7 @@ As an owner or borrower, I can browse all past and current trades involving me a
 ||3. Owner can scroll through and browse their trades.|
 | Exceptions    |2. Owner has no past or current offers.|
 ||2.1 System returns no trades.|
+|Related Artifacts|US04.08.01, US04.09.01|
 
 |  UC04.09.01 |   |
 |---|---|
@@ -133,3 +120,4 @@ As an owner or borrower, I can browse all past and current trades involving me a
 ||3. Borrower can scroll through and browse their trades.|
 | Exceptions    |2. Borrower has no past or current trades.|
 ||2.1 System returns no trades.|
+|Related Artifacts|US04.08.01, US04.09.01|
