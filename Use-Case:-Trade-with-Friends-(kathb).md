@@ -1,6 +1,6 @@
 # Trade with Friends
 
-UCTF1 ||
+UC.04.01.01 ||
 |---|---|
 Use case name:| Offer a trade
 Participating Actors:| Borrower, Owner
@@ -23,11 +23,7 @@ Related Artifacts:| US04.01.01, US04.02.01
 Notes:|
 Open Issues:|
 
-### US04.03.01
-
-As an owner, I can accept or decline a trade.
-
-|  UC04.03.01 |   |
+|  UC04.02.01 |   |
 |---|---|
 |Use Case Name |AcceptOrDeclineTrade   |
 |Actors   | Owner  |
@@ -38,7 +34,14 @@ As an owner, I can accept or decline a trade.
 | Flow | 1. System sends notification of trade request to Owner.  |
 ||2. Owner gets notification.|
 ||3. Owner accepts or declines request.|
-| Exceptions    |   |
+Exceptions|
+Qualities:|
+Constraints:|
+Includes:|
+Extends:|
+Related Artifacts:| US04.03.01
+Notes:|
+Open Issues:|
 
 ### US04.04.01
 
