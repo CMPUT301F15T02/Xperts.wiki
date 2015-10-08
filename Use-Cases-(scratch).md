@@ -21,7 +21,7 @@ Output:| Inventory from device memory is loaded on to the screen
 Normal Execution Path| 1. Owner tells the system they want to view their inventory
 || 2. System loads the inventory
 || 3. System displays the inventory on the screen
-Exception Path:| EP1
+Exception Path:| 2. EP1
 Test Description:| Tests visibility of listview of inventory
 Test source:|
 
