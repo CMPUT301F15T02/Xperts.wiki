@@ -1,11 +1,10 @@
 # Inventory
-
-UC1||
+UCI1||
 |---|---|
 Use case name:| Remove, edit, or add item to inventory
+Actors:| Owner
 Triggering event:| The owner wants to remove, edit, or add an item to their inventory
 Brief description:| Allows owners to remove, edit, or add items to their inventory
-Actors:| Owner
 Input:| Owner selects to remove, edit, or add an item to inventory
 Output:| The system displays the inventory.
 Normal Execution Path|1. Actor opens application
@@ -16,12 +15,12 @@ Normal Execution Path|1. Actor opens application
 Exception Path:|
 Test|
 
-UC2||
+UCI2||
 |---|---|
 Use case name:| View inventory
+Actors:| Owner
 Triggering event:| The owner wants to view their inventory and its details
 Brief description:| Allows owner to view their current inventory and its details
-Actors:| Owner
 Input:| Owner tells the system they want to view their inventory
 Output:| Inventory from device memory is loaded on to the screen
 Normal Execution Path|1. Owner tells the system they want to view their inventory
@@ -30,12 +29,12 @@ Normal Execution Path|1. Owner tells the system they want to view their inventor
 Exception Path:| None. Inventory is created by default
 Test| N/A
 
-UC3||
+UCI3||
 |---|---|
 Use case name:| View inventory items
+Actors:| Owner
 Triggering event:| The owner wants to view each of their inventory items
 Brief description:| Allows owners to view items in their inventory
-Actors:| Owner
 Input:| Owner selects to view inventory items
 Output:| The system displays the inventory.
 Normal Execution Path|1. Owner invokes UC2
@@ -44,12 +43,12 @@ Normal Execution Path|1. Owner invokes UC2
 Exception Path:|
 Test|
 
-UC4||
+UCI4||
 |---|---|
 Use case name:| Choose if shareable
+Actors:| Owner
 Triggering event:| Actor wants to choose if an item is shareable
 Brief description:| Allows user to set an item in their inventor to shareable
-Actors:| Owner
 Input:|
 Output:|
 Normal Execution Path|1.
@@ -58,14 +57,14 @@ Normal Execution Path|1.
 Exception Path:|
 Test|
 
-UC5||
+UCI5||
 |---|---|
 Use case name:| Edit or modify inventory items
+Actors:| Owner
 Triggering event:| Actor wants to edit or modify an item
 Brief description:| Allows actor to edit or modify an inventory item
-Actors:| Owner
-Input:| Owner tells system to edit an item
-Output:| System updates item and displays it to user
+Precondition:| Owner tells system to edit an item
+Postcondition:| System updates item and displays it to user
 Normal Execution Path|1. UC1 or UC2
 ||2. Owner tells the system they want to edit a specific item
 ||3. Owner edits the item
@@ -74,14 +73,14 @@ Normal Execution Path|1. UC1 or UC2
 Exception Path:|
 Test|
 
-UC6||
+UCI6||
 |---|---|
-Use case name:| Delete inventory 
+Use case name:| Delete inventory
+Actors:| Owner
 Triggering event:| Actor wants to delete an inventory item
 Brief description:| Allows actor to delete an inventory item
-Actors:| Owner
-Input:| Owner tells the system to delete an item
-Output:| System deletes item and shows updated inventory list to user
+Precondition:| Owner tells the system to delete an item
+Postcondition:| System deletes item and shows updated inventory list to user
 Normal Execution Path|1. UC1 or UC2
 ||2. Owner tells the system to delete an item
 ||3. System deletes the item from the inventory
