@@ -14,7 +14,9 @@ UC01.06.01 | Delete inventory
 Number|Name|Related Stories
 |---|---|---|
 UC02.01.01 | AcceptOrDeclineTrade | US04.03.01
-UC02.01.01 | OfferCounterTrade | US04.04.01
-UC02.01.01 | EditTrade | US04.05.01
-UC02.01.01 | DeleteTrade | US04.06.01
-UC02.01.01 | NotifyOfAcceptedTrade | US04.07.01
+UC02.02.01 | OfferCounterTrade | US04.04.01
+UC02.03.01 | EditTrade | US04.05.01
+UC02.04.01 | DeleteTrade | US04.06.01
+UC02.05.01 | NotifyOfAcceptedTrade | US04.07.01
+UC02.06.01 | BrowseMyTradesAsOwner | US04.08.01, US04.09.01
+UC02.06.02 | BrowseMyTradesAsBorrower | US04.08.01, US04.09.01
