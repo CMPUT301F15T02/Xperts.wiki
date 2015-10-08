@@ -74,7 +74,6 @@
 
 
 # Tests
--
 
 ```java
 import android.test.ActivityInstrumentationTestCase2;
