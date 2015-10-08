@@ -1,6 +1,13 @@
 # Inventory
 
-Revisions: Oct 11 - Updated user stories to reflect changes on eClass
+**Revisions:** Oct 11 - Updated user stories to reflect changes on eClass
+
+* 2015-10-08 - US09.01.01 and US09.02.01 clarified and editted
+* 2015-10-07 - US06.05.01 changed to manual photo download
+* 2015-10-07 - the trade with friends section had stories renumbered as US.04. (previously US.03.)
+* 2015-10-06 - the last US.06.04.01 becomes US.06.05.01
+* 2015-10-06 - claimant becomes owner in US.06.01.01
+
 
 ###  US01.01.01
 
