@@ -69,6 +69,20 @@ As a borrower, when composing a trade or counter-trade I can delete the trade
 
 As an owner, if I accept a trade both parties will be emailed all trade and item information relevant to the trade, as well owner comments for how to continue on with the trade.
 
+|  UC03.07.01 |   |
+|---|---|
+|Use Case Name |NotifyOfAcceptedTrade|
+|Actors   |Owner, Borrower|
+|Goal   |Both parties notified of accepted trade|
+|Trigger   |Owner accepts trade and supplies comments|
+| Precondition  |There is an open trade between Owner and Borrower|
+| Post Condition  |On success, both Owner and Borrower receive email with trade and service information with Owner's comments on how to continue with trade, including location, time, and date.|
+| Flow |1. Owner accepts trade.|
+||2. Owner writes comments on when, where, and how trade will happen.|
+||3. System emails Owner and Borrower with this information.|
+| Exceptions    ||
+
+
 ### US03.08.01
 
 As an owner or borrower, I can browse all past and current trades involving me.
