@@ -11,7 +11,8 @@ Output:| The system displays the inventory.
 Normal Execution Path|1. Actor opens application
 ||2. System loads the inventory from device memory
 ||3. System displays inventory to the screen
-||4. UC4, UC5, or UC6
+||4. UC3
+||5. UC4, UC5, or UC6
 Exception Path:|
 Test|
 
