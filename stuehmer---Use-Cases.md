@@ -64,7 +64,7 @@ Use case name:| Edit or modify inventory items
 Triggering event:| Actor wants to edit or modify an item
 Brief description:| Allows actor to edit or modify an inventory item
 Actors:| Owner
-Input:| User tells system to edit an item
+Input:| Owner tells system to edit an item
 Output:| System updates item and displays it to user
 Normal Execution Path|1. UC1 or UC2
 ||2. Owner tells the system they want to edit a specific item
@@ -76,28 +76,15 @@ Test|
 
 UC6||
 |---|---|
-Use case name:|
-Triggering event:|
-Brief description:|
-Actors:|
-Input:|
-Output:|
-Normal Execution Path|1.
-||2.
-||3.
-Exception Path:|
-Test|
-
-UC7||
-|---|---|
-Use case name:|
-Triggering event:|
-Brief description:|
-Actors:|
-Input:|
-Output:|
-Normal Execution Path|1.
-||2.
-||3.
+Use case name:| Delete inventory 
+Triggering event:| Actor wants to delete an inventory item
+Brief description:| Allows actor to delete an inventory item
+Actors:| Owner
+Input:| Owner tells the system to delete an item
+Output:| System deletes item and shows updated inventory list to user
+Normal Execution Path|1. UC1 or UC2
+||2. Owner tells the system to delete an item
+||3. System deletes the item from the inventory
+||4. System display updated inventory
 Exception Path:|
 Test|
