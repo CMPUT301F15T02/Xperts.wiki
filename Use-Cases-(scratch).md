@@ -1,3 +1,9 @@
+# Exception Paths
+Name||
+|---|---|
+EP1:|1. Server is down
+||2. System displays "Can't Connect to Server"
+
 # Inventory
 
 UCI1||
