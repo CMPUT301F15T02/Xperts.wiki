@@ -4,7 +4,7 @@ Name||
 EP1:| 1. Server is down
 || 2. System displays "Can't Connect to Server"
 EP2:| 1. No services are found
-|| 2. System displays "No services found"
+|| 2. System displays "Add a service"
 
 # Inventory
 
@@ -22,6 +22,7 @@ Normal Execution Path| 1. Owner tells the system they want to view their invento
 || 2. System loads the inventory
 || 3. System displays the inventory on the screen
 Exception Path:| 2. EP1
+|| 3. EP2
 Test Description:| Tests visibility of listview of inventory
 Test source:|
 
@@ -31,14 +32,14 @@ Use case name:| View an inventory service
 Actors:| Owner
 Brief description:| Allows owners to view an inventory service
 Triggering event:| The owner wants to view an inventory service
-Precondition:|
-Postcondition:|
+Precondition:| System must display inventory
+Postcondition:| System must display service
 Input:| Owner selects to view an inventory service
 Output:| The system displays the service details
 Normal Execution Path| 1. Owner invokes UCI1
 || 2. Owner tells the system they want to view a service
 || 3. System displays the service on the screen
-Exception Path:| 
+Exception Path:|
 Test|
 
 UCI3||
