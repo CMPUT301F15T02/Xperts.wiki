@@ -48,12 +48,12 @@ UC05.05.01 | ToggleImageDownload | US06.05.01
 ### Offline Behaviour
 Number|Name|Related Stories
 |---|---|---|
-UC06.01.01 | Make service offers, push information when connected online | US09.01.01
-UC06.02.01 | Make service trades, push information when connected online | US09.02.01
-UC06.03.01 | View history service offers | US09.03.01
+UC06.01.01 | AddToInventoryOffline | US09.01.01
+UC06.02.01 | MakeTradesOffline | US09.02.01
+UC06.03.01 | BrowseSearchHistory | US09.03.01
 
 ### Configuration
 Number|Name|Related Stories
 |---|---|---|
-UC07.01.01 | Download image | US10.01.01
-UC07.02.01 | Edit profile | US10.02.01
+UC07.01.01 | DownloadImage | US10.01.01
+UC07.02.01 | EditProfile | US10.02.01
