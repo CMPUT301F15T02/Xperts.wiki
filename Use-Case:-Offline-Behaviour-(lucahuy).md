@@ -26,7 +26,7 @@ Related Artifacts: | US09.02.01
 
 UC 09.03.01||
 |---|---|
-Use case name:|SearchHistory
+Use case name:|BrowseSearchHistory
 Triggering event:|Borrower views the inventories of friends that they previously looked at
 Actors:|Borrower
 Precondition:|Borrower wants to view inventories of friends they've already looked at.
