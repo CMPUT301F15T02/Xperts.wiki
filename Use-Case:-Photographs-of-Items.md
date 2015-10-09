@@ -87,7 +87,7 @@ Related Artifacts:| US06.04.01
 Notes:|
 Open Issues:|
 
-| UC06.05.01 | See US10.01.01 |
+| UC05.05.01 | See US10.01.01 |
 | ---------- | -------------- |
 | Use case name: | ToggleImageDownload |
 | Triggering event: | Borrower tells the system to either allow or disallow image downloading |
