@@ -30,7 +30,7 @@ Related Artifacts:|US 01.02.01
 Notes:|
 Open Issues:|
 Test Description:| Test if an owner can view their services they offer
-Test Source:| 
+Test Source:| [InventoryTest](https://github.com/CMPUT301F15T02/Xperts/blob/master/xpertsAppTest/src/InventoryTest.java)
 
 UC01.02.01||
 |---|---|
