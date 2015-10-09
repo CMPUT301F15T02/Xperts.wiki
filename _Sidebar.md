@@ -9,6 +9,7 @@
         * [Photographs of Items](https://github.com/CMPUT301F15T02/Xperts/wiki/Use-Case:-Photographs-of-Items)
         * [Offline behaviour](https://github.com/CMPUT301F15T02/Xperts/wiki/Use-Case:-Offline-Behaviour-(lucahuy))
         * [Configuration](https://github.com/CMPUT301F15T02/Xperts/wiki/Use-Case:-Configuration-(lucahuy))
-    * [Glossary](https://github.com/CMPUT301F15T02/Xperts/wiki/Glossary)
     * [J-Unit Tests](https://github.com/CMPUT301F15T02/Xperts/tree/master/xpertsAppTest/src)
+    * [Glossary](https://github.com/CMPUT301F15T02/Xperts/wiki/Glossary)
+    
 
