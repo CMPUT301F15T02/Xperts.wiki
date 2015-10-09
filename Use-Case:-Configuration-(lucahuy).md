@@ -1,26 +1,44 @@
 UC 10.01.01||
 |---|---|
 Use case name:|DownloadImage
+Participating Actors:|User
+Goal:| An image is downloaded to a user's local storage
 Triggering event:|User downloads service's image 
-Actors:|User
 Precondition:|User wants to download service's image 
 Post-condition:|Image is downloaded to local storage
 Flow:|1. User clicks on download button
 ||2. Dialog pops up, user confirms Yes or No
 ||3. If Yes, Toast "Image has been saved" 
+Exceptions|
+Qualities:|
+Constraints:|
+Includes:|
+Extends:|
 Related Artifacts: | US 10.01.01
+Notes:|
+Open Issues:|
+
+
 
 UC 10.01.02||
 |---|---|
 Use case name:|EditProfile
+Participating Actors:|User
+Goal:| An image is downloaded to a user's local storage
 Triggering event:|User wants to edit their profile 
-Actors:|User
 Precondition:|User wants to edit their profile
 Post-condition:|User's profile is changed
 Flow:|1. User clicks edit profile button 
 ||2. User changes his profile
 ||3. User clicks save button
+Exceptions|
+Qualities:|
+Constraints:|
+Includes:|
+Extends:|
 Related Artifacts: | US 10.02.01
+Notes:|
+Open Issues:|
 
 ### Pseudo Test
 ```java    
