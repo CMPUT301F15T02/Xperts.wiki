@@ -10,6 +10,7 @@
         * [Offline behaviour](https://github.com/CMPUT301F15T02/Xperts/wiki/Use-Case:-Offline-Behaviour-(lucahuy))
         * [Configuration](https://github.com/CMPUT301F15T02/Xperts/wiki/Use-Case:-Configuration-(lucahuy))
     * [J-Unit Tests](https://github.com/CMPUT301F15T02/Xperts/tree/master/xpertsAppTest/src)
+    * [Release Plan](https://github.com/CMPUT301F15T02/Xperts/wiki/Release-Plan)
     * [Glossary](https://github.com/CMPUT301F15T02/Xperts/wiki/Glossary)
     
 
