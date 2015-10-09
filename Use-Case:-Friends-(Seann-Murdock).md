@@ -1,7 +1,7 @@
 #Friends
 UC02.01.01  ||
 |---|---|
-Use case name:|Add Friend
+Use case name:|AddFriend
 Participating Actors:| User
 Goal:| User adds a friend to their friend list 
 Trigger:| User chooses the add friend option
