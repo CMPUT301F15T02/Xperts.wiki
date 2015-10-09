@@ -10,19 +10,19 @@ A _**system administrator**_ is an individual responsible for maintaining a mult
 
 A _**friend**_ is a user you know and have added.
 
-A user's _**profile**_ is a brief description that provides information about that user<sup>2</sup>. The information includes contact information and the user's city.
+A user's _**profile**_ is a brief description that provides information about that user.<sup>2</sup> The information includes contact information and the user's city.
 
-A _**service**_ is a useful labor that does not produce a tangible commodity<sup>3</sup>.
+A _**service**_ is a useful labor that does not produce a tangible commodity.<sup>3</sup>
 
-An _**inventory**_ is an itemized list of current services the user is able to offer<sup>4</sup>.
+An _**inventory**_ is an itemized list of current services the user is able to offer.<sup>4</sup>
 
-A _**category**_ is a group of services that are similar in some way<sup>5</sup>.
+A _**category**_ is a group of services that are similar in some way.<sup>5</sup>
 
-A _**trade**_ is the exchange of one service for another<sup>6</sup>.
+A _**trade**_ is the exchange of one service for another.<sup>6</sup>
 
 A _**counter trade**_ occurs when the owner does not want to accept the current offered trade but would like to add more services to the already existing trade.
 
-_**Notifications**_ are updates about trade activity<sup>7</sup>. An owner gets a notification when a borrower offers a trade.
+_**Notifications**_ are updates about trade activity.<sup>7</sup> An owner gets a notification when a borrower offers a trade.
 
 When a user _**accepts**_ a trade they are agreeing to the trade.
 
