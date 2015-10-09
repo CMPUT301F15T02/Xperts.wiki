@@ -123,8 +123,8 @@ Extends:|
 Related Artifacts:|US 01.01.01, US 01.05.01
 Notes:|
 Open Issues:|
-Test Description:|
-Test Source:|
+Test Description:| Test if owner can delete a service
+Test Source:| [InventoryTest](https://github.com/CMPUT301F15T02/Xperts/blob/master/xpertsAppTest/src/InventoryTest.java)
 
 UC01.06.01||
 |---|---|
@@ -146,8 +146,8 @@ Extends:|
 Related Artifacts:|US 01.03.01 (second one)
 Notes:|
 Open Issues:|
-Test Description:|
-Test Source:|
+Test Description:| Testif an owner can make a service shareable
+Test Source:| [InventoryTest](https://github.com/CMPUT301F15T02/Xperts/blob/master/xpertsAppTest/src/InventoryTest.java)
 
 UC01.07.01||
 |---|---|
@@ -170,8 +170,8 @@ Extends:|
 Related Artifacts:|US 01.06.01
 Notes:|
 Open Issues:|
-Test Description:|
-Test Source:|
+Test Description:| Test if owner can select a category
+Test Source:| [InventoryTest](https://github.com/CMPUT301F15T02/Xperts/blob/master/xpertsAppTest/src/InventoryTest.java)
 
 UC01.08.01||
 |---|---|
