@@ -4,10 +4,11 @@ Number|Name|Related Stories
 UC01.01.01 | View inventory
 UC01.02.01 | View  an inventory service
 UC01.03.01 | Add inventory service
-UC01.04.01 | Choose if shareable
-UC01.05.01 | Edit a service
-UC01.06.01 | Choose a service category
-UC01.07.01 | Describe a service
+UC01.04.01 | Edit a service
+UC01.05.01 | Delete a service
+UC01.06.01 | Choose if shareable
+UC01.07.01 | Choose service category
+UC01.08.01 | Describe a service
 
 ### Friends
 Number|Name|Related Stories
