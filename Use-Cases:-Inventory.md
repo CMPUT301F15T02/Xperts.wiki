@@ -11,7 +11,7 @@ EP2:| 1. No services in inventory
 
 UC01.01.01||
 |---|---|
-Use case name:| View inventory
+Use Case Name:| View inventory
 Actors:| Owner
 Goal:| Owner wants to view their inventory
 Triggering event:| Owner selects their inventory
@@ -29,10 +29,12 @@ Extends:|
 Related Artifacts:|
 Notes:|
 Open Issues:|
+Test Description:|
+Test Source:|
 
 UC01.02.01||
 |---|---|
-Use case name:| View an inventory service
+Use Case Name:| View an inventory service
 Actors:| Owner
 Goal:| Owner wants to view an inventory service
 Triggering event:| The owner selects an inventory service
@@ -49,10 +51,12 @@ Extends:|
 Related Artifacts:|
 Notes:|
 Open Issues:|
+Test Description:|
+Test Source:|
 
 UC01.03.01||
 |---|---|
-Use case name:| Add inventory service
+Use Case Name:| Add inventory service
 Actors:| Owner
 Goal:| Owner wants to add a service to the inventory
 Triggering event:| Actor selects add a service
@@ -70,6 +74,8 @@ Extends:|
 Related Artifacts:|
 Notes:|
 Open Issues:|
+Test Description:|
+Test Source:|
 
 UC01.04.01||
 |---|---|
@@ -93,6 +99,8 @@ Extends:|
 Related Artifacts:|
 Notes:|
 Open Issues:|
+Test Description:|
+Test Source:|
 
 UC01.05.01||
 |---|---|
@@ -115,10 +123,12 @@ Extends:|
 Related Artifacts:|
 Notes:|
 Open Issues:|
+Test Description:|
+Test Source:|
 
 UC01.06.01||
 |---|---|
-Use case name:| Choose if shareable
+Use Case Name:| Choose if shareable
 Actors:| Owner
 Goal:| Owner wants to set if a service is shareable
 Triggering event:| Actor selects if a service is shareable
@@ -136,10 +146,12 @@ Extends:|
 Related Artifacts:|
 Notes:|
 Open Issues:|
+Test Description:|
+Test Source:|
 
 UC01.07.01||
 |---|---|
-Use case name:| Choose service category
+Use Case Name:| Choose service category
 Actors:| Owner
 Goal:| Owner wants to choose the category of a service
 Triggering event:| Owner selects the category for a service
@@ -158,10 +170,12 @@ Extends:|
 Related Artifacts:|
 Notes:|
 Open Issues:|
+Test Description:|
+Test Source:|
 
 UC01.08.01||
 |---|---|
-Use case name:| Describe a service
+Use Case Name:| Describe a service
 Actors:| Owner
 Goal:| Owner wants to describe a service
 Triggering event:| Owner selects to describe a service
@@ -180,3 +194,5 @@ Extends:|
 Related Artifacts:|
 Notes:|
 Open Issues:|
+Test Description:|
+Test Source:|
