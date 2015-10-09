@@ -6,7 +6,7 @@
         * [Friends](https://github.com/CMPUT301F15T02/Xperts/wiki/Use-Case:-Friends-(Seann-Murdock))
         * [Browse & Search](https://github.com/CMPUT301F15T02/Xperts/wiki/Use-Case:-Browse-Search-Inventories-of-Friends-(Seann-Murdock))
         * [Trading](https://github.com/CMPUT301F15T02/Xperts/wiki/Use-Case:-Trade-with-Friends-(kathb))
+        * [Photographs of Items](https://github.com/CMPUT301F15T02/Xperts/wiki/Use-Case:-Photographs-of-Items)
         * [Offline behaviour](https://github.com/CMPUT301F15T02/Xperts/wiki/Use-Case:-Offline-Behaviour-(lucahuy))
         * [Configuration](https://github.com/CMPUT301F15T02/Xperts/wiki/Use-Case:-Configuration-(lucahuy))
-        * [Photographs of Items](https://github.com/CMPUT301F15T02/Xperts/wiki/Use-Case:-Photographs-of-Items)
     * [Glossary](https://github.com/CMPUT301F15T02/Xperts/wiki/Glossary)
