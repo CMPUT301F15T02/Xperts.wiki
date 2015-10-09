@@ -29,8 +29,8 @@ Extends:|
 Related Artifacts:|US 01.02.01
 Notes:|
 Open Issues:|
-Test Description:|
-Test Source:|
+Test Description:| Test if an owner can view their services they offer
+Test Source:| 
 
 UC01.02.01||
 |---|---|
