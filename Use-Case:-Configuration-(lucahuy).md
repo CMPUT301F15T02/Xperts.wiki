@@ -1,6 +1,6 @@
 UC 10.01.01||
 |---|---|
-Use case name:|Download image
+Use case name:|DownloadImage
 Triggering event:|User downloads service's image 
 Actors:|User
 Precondition:|User wants to download service's image 
@@ -8,19 +8,19 @@ Post-condition:|Image is downloaded to local storage
 Flow:|1. User clicks on download button
 ||2. Dialog pops up, user confirms Yes or No
 ||3. If Yes, Toast "Image has been saved" 
-Test|Yes
+Related Artifacts: | US 10.01.01
 
 UC 10.01.02||
 |---|---|
-Use case name:|Edit profile
-Triggering event:|User edits his profile 
+Use case name:|EditProfile
+Triggering event:|User wants to edit their profile 
 Actors:|User
-Precondition:|User wants to edit his profile
+Precondition:|User wants to edit their profile
 Post-condition:|User's profile is changed
-Flow:|1. User clicks edit button 
+Flow:|1. User clicks edit profile button 
 ||2. User changes his profile
 ||3. User clicks save button
-Test|Yes
+Related Artifacts: | US 10.02.01
 
 ### Pseudo Test
 ```java    
