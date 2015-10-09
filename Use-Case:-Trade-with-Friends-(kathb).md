@@ -2,7 +2,7 @@
 
 UC.04.01.01 ||
 |---|---|
-Use case name:| Offer a trade
+Use case name:| OfferTrade
 Participating Actors:| Borrower, Owner
 Goal:| Create a trade event
 Trigger:| Borrower presses the trade button
