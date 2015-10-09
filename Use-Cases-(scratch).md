@@ -54,7 +54,7 @@ UCI3||
 Use case name:| Choose if shareable
 Actors:| Owner
 Goal:| Owner wants to set if a service is shareable
-Triggering event:| Actor selects if an item is shareable
+Triggering event:| Actor selects if a service is shareable
 Precondition:| System must display service
 Postcondition:| System must update the service
 Normal Execution Path|1. UCI2
@@ -78,11 +78,12 @@ Goal:| Owner wants to edit a service
 Triggering event:| Owner selects to edit a service
 Precondition:| Owner must have an inventory with items to edit
 Postcondition:| System updates service and displays it to user
-Normal Execution Path|1. UCI2
-||2. Owner tells the system they want to edit a specific item
-||3. Owner edits the item
-||4. System updates the service
-||5. System displays the service to the screen
+Normal Execution Path| 1. UCI2
+|| 2. Owner tells the system they want to edit a specific item
+|| 3. Owner edits the item
+|| 4. Owner selects finish
+|| 5. System updates the service
+|| 6. System displays the service to the screen
 Exception Path:| None
 Qualities:|
 Constraints:|
