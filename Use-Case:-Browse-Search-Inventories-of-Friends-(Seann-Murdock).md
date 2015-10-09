@@ -1,7 +1,7 @@
 # Browse/Search Inventories of Friends
 UC03.01.01 ||
 |---|---|
-Use case name:| Service Search
+Use case name:| ServiceSearch
 Participating Actors:| User
 Goal:| User wishes to search the inventories of friends 
 Trigger:| User selects the Search option
