@@ -43,4 +43,5 @@ A user is _**offline**_ when the app is not connected to the Internet.
 5. http://www.merriam-webster.com/dictionary/category
 6. http://www.thefreedictionary.com/trade
 7. https://www.facebook.com/help/327994277286267/
-\nAll accessed October 8, 2015.
+
+All accessed October 8, 2015.
