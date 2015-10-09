@@ -10,7 +10,7 @@ Postcondition:| On success friend is added to User's friend list
 Basic Flow|1. User Navigates to the friends activity
 ||2. User selects "Add friend" button
 ||3. System asks user to input the username of the friend they would like to add to their friend list
-||4. User enters the username of the friend(user) they wish to add to their friend list 
+||4. User enters the username of the other user they wish to add to their friend list 
 ||5. System verifies that the entered username exists
 ||6. System verifies that the entered username is not already in the user's friend list
 ||7. System adds the entered username into the user's friend list
