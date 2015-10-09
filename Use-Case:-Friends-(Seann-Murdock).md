@@ -31,7 +31,7 @@ Open Issues:|
 
 UC02.02.01  ||
 |---|---|
-Use case name:|Remove Friend
+Use case name:|RemoveFriend
 Participating Actors:| User
 Goal:| User removes a friend from their friend list 
 Trigger:| User chooses the remove friend option
@@ -56,10 +56,10 @@ Open Issues:|
 
 UC02.03.01  ||
 |---|---|
-Use case name:| Create new User account
+Use case name:| CreateNewUserAccount
 Participating Actors:| User
 Goal:| Create a new User in the application database
-Trigger:|User selects the Sign upp button from the main screen
+Trigger:|User selects the Signup button from the main screen
 Precondition:|The User wants to create an account for the application and knows what username they would like to have
 Postcondition:|A new User account is created
 Basic Flow|1. User selects the Sign up button from the main screen 
@@ -90,7 +90,7 @@ Open Issues:|
 
 UC02.04.01  ||
 |---|---|
-Use case name:| View Profile
+Use case name:| ViewProfile
 Participating Actors:| User(1), User(2) 
 Goal:| View the profile of known User
 Trigger:| User selects the Username of another User
