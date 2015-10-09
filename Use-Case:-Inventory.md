@@ -26,10 +26,10 @@ Qualities:|
 Constraints:|
 Includes:|
 Extends:|
-Related Artifacts:|US 01.02.01
+Related Artifacts:| US 01.02.01
 Notes:|
 Open Issues:|
-Test Description:| Test if an owner can view their services they offer
+Test Description:| Test if an owner can view their inventory
 Test Source:| [InventoryTest](https://github.com/CMPUT301F15T02/Xperts/blob/master/xpertsAppTest/src/InventoryTest.java)
 
 UC01.02.01||
@@ -48,11 +48,11 @@ Qualities:|
 Constraints:|
 Includes:|
 Extends:|
-Related Artifacts:|US 01.03.01
+Related Artifacts:| US 01.03.01
 Notes:|
 Open Issues:|
-Test Description:|
-Test Source:|
+Test Description:| Test if owner can view a service they offer
+Test Source:| [InventoryTest](https://github.com/CMPUT301F15T02/Xperts/blob/master/xpertsAppTest/src/InventoryTest.java)
 
 UC01.03.01||
 |---|---|
@@ -74,8 +74,8 @@ Extends:|
 Related Artifacts:|US 01.01.01, US 01.07.01
 Notes:|
 Open Issues:|
-Test Description:|
-Test Source:|
+Test Description:| Test if owner can add a service to their inventory
+Test Source:| [InventoryTest](https://github.com/CMPUT301F15T02/Xperts/blob/master/xpertsAppTest/src/InventoryTest.java)
 
 UC01.04.01||
 |---|---|
@@ -191,8 +191,8 @@ Qualities:|
 Constraints:|
 Includes:|
 Extends:|
-Related Artifacts:|US 01.07.01
+Related Artifacts:| US 01.07.01
 Notes:|
 Open Issues:|
-Test Description:|
-Test Source:|
+Test Description:| Test if owner can add a description
+Test Source:| [InventoryTest](https://github.com/CMPUT301F15T02/Xperts/blob/master/xpertsAppTest/src/InventoryTest.java)
