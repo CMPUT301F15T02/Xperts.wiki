@@ -35,7 +35,10 @@ A _**cache**_ is an area of memory where inventories of friends are kept while b
 A user is _**offline**_ when the app is not connected to the Internet. 
 
 
+
+
 All accessed October 8, 2015.
+
 1. http://www.webopedia.com/TERM/S/system_administrator.html
 2. http://www.merriam-webster.com/dictionary/profile
 3. http://www.merriam-webster.com/dictionary/service
