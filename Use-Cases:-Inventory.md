@@ -73,27 +73,6 @@ Open Issues:|
 
 UC01.04.01||
 |---|---|
-Use case name:| Choose if shareable
-Actors:| Owner
-Goal:| Owner wants to set if a service is shareable
-Triggering event:| Actor selects if a service is shareable
-Precondition:| System must display service
-Postcondition:| System must update the service
-Normal Execution Path|1. UCI2
-||2. Owner tells the system if an item is shareable
-||3. System updates if a service is shareable or not 
-||4. System displays the updated service to the screen
-Exception Path:| None
-Qualities:|
-Constraints:|
-Includes:|
-Extends:|
-Related Artifacts:|
-Notes:|
-Open Issues:|
-
-UC01.05.01||
-|---|---|
 Use case name:| Edit a service
 Actors:| Owner
 Goal:| Owner wants to edit a service
@@ -139,6 +118,27 @@ Open Issues:|
 
 UC01.06.01||
 |---|---|
+Use case name:| Choose if shareable
+Actors:| Owner
+Goal:| Owner wants to set if a service is shareable
+Triggering event:| Actor selects if a service is shareable
+Precondition:| System must display service
+Postcondition:| System must update the service
+Normal Execution Path|1. UCI2
+||2. Owner tells the system if an item is shareable
+||3. System updates if a service is shareable or not 
+||4. System displays the updated service to the screen
+Exception Path:| None
+Qualities:|
+Constraints:|
+Includes:|
+Extends:|
+Related Artifacts:|
+Notes:|
+Open Issues:|
+
+UC01.07.01||
+|---|---|
 Use case name:| Choose service category
 Actors:| Owner
 Goal:| Owner wants to choose the category of a service
@@ -159,7 +159,7 @@ Related Artifacts:|
 Notes:|
 Open Issues:|
 
-UC01.07.01||
+UC01.08.01||
 |---|---|
 Use case name:| Describe a service
 Actors:| Owner
