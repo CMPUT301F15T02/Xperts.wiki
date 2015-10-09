@@ -1,42 +1,64 @@
 UC 09.01.01||
 |---|---|
 Use case name:|AddToInventoryOffline
-Triggering event:|Owner wants to add to inventory while offline.
-Actors:|Owner, System
+Participating Actors:|Owner, System
+Goal:| Service is added to inventory while Owner is offline
+Trigger:|Owner wants to add to inventory while offline.
 Precondition:|System is not connected to server.
 Postcondition:|Inventory changes are added to server.
-Flow|1. Owner makes inventory item stored locally.
-||2. System will listen if there is internet connection
-||3. If there is internet connection, push service offers
-Exception Path:|None. If no connection to Server, data is stored locally, by default
-Related Artifacts: | US09.01.01
+Basic Flow|1. Owner makes inventory item stored locally.
+||2.System will listen if there is internet connection
+||3. If there is internet connection, push service trades
+Exceptions|None. If there is no connection to server, data is stored locally, by default
+Qualities:|
+Constraints:|
+Includes:|
+Extends:|
+Related Artifacts:|US09.01.01
+Notes:|
+Open Issues:|
+
 
 UC 09.02.01||
 |---|---|
 Use case name:|MakeTradesOffline
-Triggering event:|Borrower wants to make trades while offline.
-Actors:|Borrower, System
+Participating Actors:|Borrower, System
+Goal:|A trade is saved to be uploaded when the system is connected
+Trigger:|Borrower wants to make trades while offline.
 Precondition:|System is not connected to the server.
 Postcondition:|Updated set of service trades on server.
-Flow|1. Borrower trades services locally
+Basic Flow|1. Borrower trades services locally
 ||2. System will listen if there is internet connection
 ||3. If there is internet connection, push service trades
-Exception Path:|None. If there is no connection to server, data is stored locally, by default
-Related Artifacts: | US09.02.01
+Exceptions:|None. If there is no connection to server, data is stored locally, by default
+Qualities:|
+Constraints:|
+Includes:|
+Extends:|
+Related Artifacts:| US09.02.01
+Notes:|
+Open Issues:|
 
 UC 09.03.01||
 |---|---|
 Use case name:|BrowseSearchHistory
-Triggering event:|Borrower views the inventories of friends that they previously looked at
-Actors:|Borrower
+Participating Actors:|Borrower
+Goal:|Borrower is able to view search history
+Trigger:|Borrower views the inventories of friends that they previously looked at
 Precondition:|Borrower wants to view inventories of friends they've already looked at.
-Post-condition:|Cached inventories from local storage is loaded on to the screen
-Flow|1. Borrower clicks on Search History
-||2. System loads cached items from local storage
+Postcondition:|Cached inventories from local storage is loaded on to the screen
+Basic Flow|1.Borrower clicks on Search History
+||2.System loads cached items from local storage
 ||3. System displays cached items on the screen
-Exception Path:|1. There are no cached items
-||2. System displays error message "No history found"||
+Exceptions|2. There are no cached items
+||2.1 System displays error message "No history found"||
+Qualities:|
+Constraints:|
+Includes:|
+Extends:|
 Related Artifacts: | US 09.03.01
+Notes:|
+Open Issues:|
 
 ### Pseudo Test
 ```java    
