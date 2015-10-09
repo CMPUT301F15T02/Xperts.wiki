@@ -1,6 +1,6 @@
 * [Home](https://github.com/CMPUT301F15T02/Xperts/wiki)
 * Project Part 2
-    * [UI Mockups, Storyboard, and Prototype])https://github.com/CMPUT301F15T02/Xperts/wiki/UI-Storyboard-and-Prototype_
+    * [UI Mockups, Storyboard, and Prototype](https://github.com/CMPUT301F15T02/Xperts/wiki/UI-Storyboard-and-Prototype)
     * [Use Case Overview](https://github.com/CMPUT301F15T02/Xperts/wiki/Use-Cases-Overview)
     * Use Cases
         * [Inventory](https://github.com/CMPUT301F15T02/Xperts/wiki/Use-Case:-Inventory-(stuehmer))
