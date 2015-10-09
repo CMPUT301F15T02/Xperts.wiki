@@ -48,8 +48,9 @@ UC05.05.01 | ToggleImageDownload | US06.05.01
 ### Offline Behaviour
 Number|Name|Related Stories
 |---|---|---|
-UC06.01.01 | Push changed information (inventories and trades) when connected online | US09.01.01, US09.02.01
-UC06.02.01 | View history inventories | US09.03.01
+UC06.01.01 | Make service offers, push information when connected online | US09.01.01
+UC06.02.01 | Make service trades, push information when connected online | US09.02.01
+UC06.03.01 | View history service offers | US09.03.01
 
 ### Configuration
 Number|Name|Related Stories
