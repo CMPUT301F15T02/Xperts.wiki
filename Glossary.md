@@ -36,9 +36,6 @@ A user is _**offline**_ when the app is not connected to the Internet.
 
 
 
-
-All accessed October 8, 2015.
-
 1. http://www.webopedia.com/TERM/S/system_administrator.html
 2. http://www.merriam-webster.com/dictionary/profile
 3. http://www.merriam-webster.com/dictionary/service
@@ -46,3 +43,4 @@ All accessed October 8, 2015.
 5. http://www.merriam-webster.com/dictionary/category
 6. http://www.thefreedictionary.com/trade
 7. https://www.facebook.com/help/327994277286267/
+\nAll accessed October 8, 2015.
