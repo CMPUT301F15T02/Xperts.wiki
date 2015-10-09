@@ -6,7 +6,7 @@ An _**owner**_ is a user who has services to offer as a trade.
 
 A _**borrower**_ is a user who initiates a trade with an owner. A borrower should have services in their inventory.
 
-A _**system administrator**_ is an individual responsible for maintaining a multi-user computer system<sup>1</sup>. In this system, the system admin wants all images to be under 65536 bytes in size.
+A _**system administrator**_ is an individual responsible for maintaining a multi-user computer system.<sup>1</sup> In this system, the system admin wants all images to be under 65536 bytes in size.
 
 A _**friend**_ is a user you know and have added.
 
