@@ -1,6 +1,6 @@
 # Trade with Friends
 
-UC.04.01.01 ||
+UC04.01.01 ||
 |---|---|
 Use case name:| OfferTrade
 Participating Actors:| Borrower, Owner
