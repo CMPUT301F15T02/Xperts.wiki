@@ -5,11 +5,11 @@
 | UC05.01.01 |     |
 | ---------- | --- |
 | Use case name: | AttachPhotographs |
-| Triggering event: | Actor wants to attach a photo |
-| Brief description: | Allow actor to attach photographs |
+| Triggering event: | Owner wants to attach a photo |
+| Brief description: | Allow owner to attach photographs |
 | Actors: | Owner |
-| Input: | Owner tells system to attach an image |
-| Output: | The image is attached to the item |
+| Precondition: | Owner tells system to attach an image |
+| Postcondition: | The image is attached to the item |
 | Normal Execution Path: | 1. Owner adds a new item (US01.01.01) |
 || 2. While adding the item, Owner signals to the system they want to attach an image |
 || 3. System presents a dialog for picking an image |
@@ -27,11 +27,11 @@ Open Issues:|
 | UC05.02.01 |     |
 | ---------- | --- |
 | Use case name: | ViewPhotographs |
-| Triggering event: | Actor wants to view attached photos their item |
-| Brief description: | Allow the actor to view the attached images on their item |
+| Triggering event: | Owner wants to view attached photos their item |
+| Brief description: | Allow the owner to view the attached images on their item |
 | Actors: | Owner |
-| Input: | Owner tells the system that they wish to view the attached images on their item |
-| Output: | The system presents a view containing the images attached to the item |
+| Precondition: | Owner tells the system that they wish to view the attached images on their item |
+| Postcondition: | The system presents a view containing the images attached to the item |
 | Normal Execution Path: | 1. Owner browses their items (US01.02.01) |
 || 2. Owner chooses to view an item (US01.03.01) |
 || 3. System presents detailed information about the item |
@@ -49,11 +49,11 @@ Open Issues:|
 | UC05.03.01 |     |
 | ---------- | --- |
 | Use case name: | DeletePhotograph |
-| Triggering event: | Actor wants to delete an attached photo from an item |
-| Brief description: | Allow the actor to go back and remove an image from an item |
+| Triggering event: | Owner wants to delete an attached photo from an item |
+| Brief description: | Allow the owner to go back and remove an image from an item |
 | Actors: | Owner |
-| Input: | Owner tells the system they wish to delete an image from their item |
-| Output: | The system deletes the image |
+| Precondition: | Owner tells the system they wish to delete an image from their item |
+| Postcondition: | The system deletes the image |
 | Normal Execution Path: | 1. Owner browses their items (US01.02.01) |
 || 2. Owner chooses to view an item (US01.03.01) |
 || 3. Owner views the images attached to the item (US06.02.01) |
@@ -72,9 +72,9 @@ Open Issues:|
 | Use case name: | ImageSizeLimit |
 | Triggering event: | Owner attaches an image to an item |
 | Brief description: | When an Owner tries to attach an image to an item, the size of the image should be check to ensure it meets the size requirements |
-| Actors: | SysAdmin |
-| Input: | The image the Owner is trying to attach |
-| Output: | Whether or not the image can be attached |
+| Actors: | SysAdmin, Owner |
+| Precondition: | The image the Owner is trying to attach |
+| Postcondition: | Whether or not the image can be attached |
 | Normal Execution Path: | 1. Owner attempts to attach an image (UC06.01.01) |
 || 2. Image size is checked by the system |
 || 3. Image is attached |
@@ -90,11 +90,11 @@ Open Issues:|
 | UC06.05.01 | See US10.01.01 |
 | ---------- | -------------- |
 | Use case name: | ToggleImageDownload |
-| Triggering event: | Actor tells the system to either allow or disallow image downloading |
-| Brief description: | When the Actor whishes to allows or block image downloading, the system should comply and only download image when allowed |
+| Triggering event: | Borrower tells the system to either allow or disallow image downloading |
+| Brief description: | When the Borrower whishes to allows or block image downloading, the system should comply and only download image when allowed |
 | Actors: | Borrower |
-| Input: | Borrower tells the system to allow or block image downloads |
-| Output: | System either starts or stops downloading new images |
+| Precondition: | Borrower tells the system to allow or block image downloads |
+| Postcondition: | System either starts or stops downloading new images |
 | Normal Execution Path: | 1. Borrower is browsing the settings (US10.01.01) |
 || 2. Borrower toggles the switch to allow or disallow image downloading |
 || 3. Systems responds accordingly |
