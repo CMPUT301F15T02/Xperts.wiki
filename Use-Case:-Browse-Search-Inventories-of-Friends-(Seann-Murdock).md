@@ -79,4 +79,3 @@ public class SearchTest extends ActivityInstrumentationTestCase2 {
 		assertTrue(user.servicelist.CategorySearch(Mechanical),service);
 	}	
 }
-	```
