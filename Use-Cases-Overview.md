@@ -1,14 +1,15 @@
 ### Inventory
+
 Number|Name|Related Stories
 |---|---|---|
-UC01.01.01 | View inventory
-UC01.02.01 | View  an inventory service
-UC01.03.01 | Add inventory service
-UC01.04.01 | Edit a service
-UC01.05.01 | Delete a service
-UC01.06.01 | Choose if shareable
-UC01.07.01 | Choose service category
-UC01.08.01 | Describe a service
+UC01.01.01 | View inventory | US01.02.01
+UC01.02.01 | View  an inventory service | US01.03.01
+UC01.03.01 | Add inventory service | US01.01.01
+UC01.04.01 | Edit a service | US01.01.01, US01.04.01
+UC01.05.01 | Delete a service | US01.01.01, US01.05.01
+UC01.06.01 | Choose if shareable | US01.01.01, US01.03.01
+UC01.07.01 | Choose service category | US01.01.01, US01.06.01
+UC01.08.01 | Describe a service | US01.07.01
 
 ### Friends
 Number|Name|Related Stories
