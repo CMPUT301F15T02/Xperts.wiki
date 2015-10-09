@@ -2,7 +2,7 @@
 * Project Part 2
     * [UI Mockups, Storyboard, and Prototype](https://github.com/CMPUT301F15T02/Xperts/wiki/UI-Storyboard-and-Prototype)
     * Use Cases
-        * [Inventory](https://github.com/CMPUT301F15T02/Xperts/wiki/Use-Case:-Inventory-(stuehmer))
+        * [Inventory](https://github.com/CMPUT301F15T02/Xperts/wiki/Use-Case:-Inventory)
         * [Friends](https://github.com/CMPUT301F15T02/Xperts/wiki/Use-Case:-Friends-(Seann-Murdock))
         * [Browse & Search](https://github.com/CMPUT301F15T02/Xperts/wiki/Use-Case:-Browse-Search-Inventories-of-Friends-(Seann-Murdock))
         * [Trading](https://github.com/CMPUT301F15T02/Xperts/wiki/Use-Case:-Trade-with-Friends-(kathb))
