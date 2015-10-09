@@ -11,7 +11,7 @@ EP2:| 1. No services in inventory
 
 UC01.01.01||
 |---|---|
-Use Case Name:| View inventory
+Use Case Name:| ViewInventory
 Actors:| Owner
 Goal:| Owner wants to view their inventory
 Triggering event:| Owner selects their inventory
@@ -26,7 +26,7 @@ Qualities:|
 Constraints:|
 Includes:|
 Extends:|
-Related Artifacts:|
+Related Artifacts:|US 01.02.01
 Notes:|
 Open Issues:|
 Test Description:|
@@ -34,7 +34,7 @@ Test Source:|
 
 UC01.02.01||
 |---|---|
-Use Case Name:| View an inventory service
+Use Case Name:| ViewInventoryService
 Actors:| Owner
 Goal:| Owner wants to view an inventory service
 Triggering event:| The owner selects an inventory service
@@ -48,7 +48,7 @@ Qualities:|
 Constraints:|
 Includes:|
 Extends:|
-Related Artifacts:|
+Related Artifacts:|US 01.03.01
 Notes:|
 Open Issues:|
 Test Description:|
@@ -56,7 +56,7 @@ Test Source:|
 
 UC01.03.01||
 |---|---|
-Use Case Name:| Add inventory service
+Use Case Name:| AddInventoryService
 Actors:| Owner
 Goal:| Owner wants to add a service to the inventory
 Triggering event:| Actor selects add a service
@@ -67,11 +67,11 @@ Normal Execution Path|1. UCI2
 ||3. System brings up edit screen for new item
 ||4. System displays the updated service to the screen
 Exception Path:| None
-Qualities:|
+Qualities:|The navigation path to add a service must be as short as possible.
 Constraints:|
 Includes:|
 Extends:|
-Related Artifacts:|
+Related Artifacts:|US 01.01.01, US 01.07.01
 Notes:|
 Open Issues:|
 Test Description:|
@@ -79,7 +79,7 @@ Test Source:|
 
 UC01.04.01||
 |---|---|
-Use case name:| Edit a service
+Use case name:| EditService
 Actors:| Owner
 Goal:| Owner wants to edit a service
 Triggering event:| Owner selects to edit a service
@@ -96,7 +96,7 @@ Qualities:|
 Constraints:|
 Includes:|
 Extends:|
-Related Artifacts:|
+Related Artifacts:|US 01.01.01, US 01.04.01
 Notes:|
 Open Issues:|
 Test Description:|
@@ -104,7 +104,7 @@ Test Source:|
 
 UC01.05.01||
 |---|---|
-Use case name:| Delete a service
+Use case name:| DeleteService
 Actors:| Owner
 Goal:| Owner wants to delete a service
 Triggering event:| Owner selects to delete a service
@@ -120,7 +120,7 @@ Qualities:|
 Constraints:|
 Includes:|
 Extends:|
-Related Artifacts:|
+Related Artifacts:|US 01.01.01, US 01.05.01
 Notes:|
 Open Issues:|
 Test Description:|
@@ -128,7 +128,7 @@ Test Source:|
 
 UC01.06.01||
 |---|---|
-Use Case Name:| Choose if shareable
+Use Case Name:| ChooseIfShareable
 Actors:| Owner
 Goal:| Owner wants to set if a service is shareable
 Triggering event:| Actor selects if a service is shareable
@@ -143,7 +143,7 @@ Qualities:|
 Constraints:|
 Includes:|
 Extends:|
-Related Artifacts:|
+Related Artifacts:|US 01.03.01 (second one)
 Notes:|
 Open Issues:|
 Test Description:|
@@ -151,7 +151,7 @@ Test Source:|
 
 UC01.07.01||
 |---|---|
-Use Case Name:| Choose service category
+Use Case Name:| ChooseServiceCategory
 Actors:| Owner
 Goal:| Owner wants to choose the category of a service
 Triggering event:| Owner selects the category for a service
@@ -167,7 +167,7 @@ Qualities:|
 Constraints:|
 Includes:|
 Extends:|
-Related Artifacts:|
+Related Artifacts:|US 01.06.01
 Notes:|
 Open Issues:|
 Test Description:|
@@ -175,7 +175,7 @@ Test Source:|
 
 UC01.08.01||
 |---|---|
-Use Case Name:| Describe a service
+Use Case Name:| DescribeService
 Actors:| Owner
 Goal:| Owner wants to describe a service
 Triggering event:| Owner selects to describe a service
@@ -185,13 +185,13 @@ Normal Execution Path| 1. UCI2
 || 2. Owner provides the description of service
 || 3. System updates the description
 || 4. System displays the services description
-Exception Path:| 3. System unable to delete a service
-|| 4. System displays "Unable to delete service"
+Exception Path:| 3. System unable to update service
+|| 3.1 System displays "Unable to update service"
 Qualities:|
 Constraints:|
 Includes:|
 Extends:|
-Related Artifacts:|
+Related Artifacts:|US 01.07.01
 Notes:|
 Open Issues:|
 Test Description:|
