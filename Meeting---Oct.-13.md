@@ -3,7 +3,8 @@
 2. discuss everyones strengths/experience and split up into two teams each with a leader
 3. what is each team responsible for?
 4. create github issues for everyone with milestones and tasks
-5. UML diagram collaboration tools (lucidchart?)
+5. Set up project
+6. UML diagram collaboration tools (lucidchart?)
 
 ### Attendance:
 Name | Present
