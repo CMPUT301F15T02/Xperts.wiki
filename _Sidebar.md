@@ -12,5 +12,9 @@
     * [J-Unit Tests](https://github.com/CMPUT301F15T02/Xperts/tree/master/xpertsAppTest/src)
     * [Release Plan](https://github.com/CMPUT301F15T02/Xperts/wiki/Release-Plan)
     * [Glossary](https://github.com/CMPUT301F15T02/Xperts/wiki/Glossary)
+    * Meetings
+        * [Sep 29] (https://github.com/CMPUT301F15T02/Xperts/wiki/Meeting---Sep.-29)
+        * [Oct 6] (https://github.com/CMPUT301F15T02/Xperts/wiki/Meeting-Oct.-6)
+        * [Oct 13] (https://github.com/CMPUT301F15T02/Xperts/wiki/Meeting---Oct.-13)
     
 
