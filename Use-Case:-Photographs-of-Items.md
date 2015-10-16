@@ -159,10 +159,10 @@ public class PhotoTests extends ActivityInstrumentationTestCase2 {
 	
 	public testToggleImageDownload() {
 		ResourceManager rm = ResourceManager.sharedResourceManager();
-		rm.setAllowsDownloads(true);
-		assertTrue(rm.getAllowsDownloads);
 		rm.setAllowsDownloads(false);
 		asserFalse(rm.getAllowsDownloads);
+		Resource res = new Resource(...);
+		rm.downloadResource(res);
 	}
 }
 ```
