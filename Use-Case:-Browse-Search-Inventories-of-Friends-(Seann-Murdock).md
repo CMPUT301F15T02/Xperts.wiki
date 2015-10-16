@@ -70,6 +70,25 @@ Related Artifacts:|  US03.01.02
 Notes:|
 Open Issues:|
 
+UC03.04.01 ||
+|---|---|
+Use case name:| SetServicePrivacy
+Participating Actors:| User
+Goal:| User wishes to set the visibility of a service
+Trigger:| User is adding a service
+Precondition:| User is adding a service and wants to set it to private (offer only)
+Postcondition:| On success, service will be added to user's inventory but only visible to the user
+Basic Flow|1. User invokes UC01.03.01
+||2. User selects the private/public toggle button (default is public)
+||3. System adds the item to the user's inventory
+Exceptions| 
+Qualities:| System adds item in under 5 seconds
+Constraints:| Use existing User database
+Includes:|
+Extends:|
+Related Artifacts:|  US04.02.01
+Notes:|
+Open Issues:|
 
 
 #Unit Tests
@@ -125,5 +144,14 @@ public class SearchTest extends ActivityInstrumentationTestCase2 {
 		user.addService(service);
 		assertTrue(user.servicelist.TextquerySearch(Knitting),service);
 		assertTrue(user.servicelist.CategorySearch(Mechanical),service);
-	}	
+	}
+
+        public void testServiceVisibility() {
+               User user = new User();
+               User user2 = new User();
+               Service service = new Service();
+	       Service.setPrivate("True");
+               user.addService(service);
+               assertFalse(user2.servicelist.contains(service)); //not visible to others
+               assertTrue(user.servicelist.contains(service));  // visible to self
 }
