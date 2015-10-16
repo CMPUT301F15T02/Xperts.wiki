@@ -150,43 +150,68 @@ Open Issues:|
 
 |  UC04.07.01 |   |
 |---|---|
-|Use Case Name |BrowseMyTradesAsOwner|
-|Actors   |Owner|
-|Goal   |Owner browses all past and current trades offered to them.|
-|Trigger   |Owner chooses Browse My Offers option.|
-| Precondition  |Owner is logged in to their profile.|
-| Post Condition  |Owner can browse all past and current trades offered to them.|
-| Flow |1. Owner selects Browse My Offers option.|
-||2. System loads past and current trades offered to the Owner.|
-||3. Owner can scroll through and browse their trades.|
-| Exceptions    |2. Owner has no past or current offers.|
-||2.1 System returns no trades.|
+|Use Case Name |BrowseMyTrades|
+|Actors   |User|
+|Goal   |User browses all past and current trades they're involved in|
+|Trigger   |User chooses Offers option|
+| Precondition  |User wants to browse their trades|
+| Post Condition  |User browses all past and current trades offered to them|
+| Flow |1. User selects Offers option|
+||2. System loads past and current trades offered to the User|
+||3. User can browse their trades.|
+| Exceptions    |2. User has no past or current offers|
+||2.1 System returns no trades|
 Qualities:|
 Constraints:|
 Includes:|
 Extends:|
-Related Artifacts:| US04.08.01, US04.09.01
+Related Artifacts:| US04.08.01
 Notes:|
 Open Issues:|
 
 |  UC04.07.02 |   |
 |---|---|
 |Use Case Name |BrowseMyTradesAsBorrower|
-|Actors   |Borrower|
-|Goal   |Borrower browses all past and current trades.|
-|Trigger   |Borrower chooses Browse My Trades.|
-| Precondition  |Borrower is logged in to their profile.|
-| Post Condition  |Borrower can browse all past and current trades.|
-| Flow |1. Borrower selects Browse My Trades option.|
-||2. System loads the Borrower's past and current trades.|
-||3. Borrower can scroll through and browse their trades.|
-| Exceptions    |2. Borrower has no past or current trades.|
-||2.1 System returns no trades.|
+|Actors   |User|
+|Goal   |User browses all trades with them as borrower|
+|Trigger   |User chooses Offers|
+| Precondition  |User wants to browse their trades with them as borrower|
+| Post Condition  |User can browse all past and current trades|
+| Flow |1. User selects Offers option|
+||2. System loads the User's past and current trades|
+||3. User selects Outgoing option|
+||4. Systems shows all trades with user as borrower|
+||5. User can browse their trades involving them as borrower|
+| Exceptions    |2. User has no past or current trades|
+||2.1 System returns no trades|
 Qualities:|
 Constraints:|
 Includes:|
 Extends:|
-Related Artifacts:| US04.08.01, US04.09.01
+Related Artifacts:| US04.09.01
+Notes:|
+Open Issues:|
+
+|  UC04.07.02 |   |
+|---|---|
+|Use Case Name |BrowseMyTradesAsOwner|
+|Actors   |User|
+|Goal   |User browses all trades with them as owner|
+|Trigger   |User chooses Offers|
+| Precondition  |User wants to browse their trades with them as owner|
+| Post Condition  |User can browse all past and current trades|
+| Flow |1. User selects Offers option|
+||2. System loads the User's past and current trades|
+||3. User selects Incoming option|
+||4. Systems shows all trades with user as owner|
+||5. User can browse their trades involving them as owner|
+| Exceptions    |2. User has no past or current trades|
+||2.1 System returns no trades|
+Qualities:|
+Constraints:|
+Includes:|
+Extends:|
+Related Artifacts:| US04.09.01
 Notes:|
 Open Issues:|
 
