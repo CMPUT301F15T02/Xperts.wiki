@@ -1,14 +1,14 @@
 UC 10.01.01||
 |---|---|
-Use case name:|DownloadImage
+Use case name:|ToggleImageDownload
 Participating Actors:|User
-Goal:| An image is downloaded to a user's local storage
-Triggering event:|User downloads image 
-Precondition:|User wants to download image 
-Post-condition:|Image is downloaded to local storage
-Flow:|1. User clicks on download button
-||2. Dialog pops up, user confirms Yes or No
-||3. If Yes, Toast "Image has been saved" 
+Goal:| System should only download images when image downloading is enabled. Images should not be downloaded if disabled.
+Triggering event:|User tells the system to either allow or disallow image downloading
+Precondition:|User wants to allow or disable image downloads
+Post-condition:|System either starts or stops downloading new images
+Flow:|1. User selects Settings in their profile
+||2. User can disable image downloading
+||3. System responds accordingly
 Exceptions|
 Qualities:|
 Constraints:|
