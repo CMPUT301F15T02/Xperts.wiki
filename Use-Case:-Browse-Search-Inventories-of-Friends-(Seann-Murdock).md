@@ -24,6 +24,30 @@ Related Artifacts:| US03.01.01, US03.01.02, US03.01.03, US03.02.01
 Notes:|
 Open Issues:|
 
+UC03.02.01 ||
+|---|---|
+Use case name:| ServiceCategorySearch
+Participating Actors:| User
+Goal:| User wishes to search the inventories of friends by category
+Trigger:| User selects the Search option
+Precondition:| User knows the  category of a service they wish to browse, User knows at least one User
+Postcondition:| On success, services which match the criteria are displayed
+Basic Flow|1. User selects Browse Services button
+||2. System displays all friends services
+||3. User Selects Category Drop down menu
+||4. System displays drop down menu pop up
+||5. User Selects a Category
+||6. System returns and displays only the services that match this category
+Exceptions| 
+Qualities:| System returns search information in under 15 seconds
+Constraints:| Use existing User database
+Includes:|
+Extends:|
+Related Artifacts:|  US03.01.02,
+Notes:|
+Open Issues:|
+
+
 #Unit Tests
 ```
 import android.test.ActivityInstrumentationTestCase2;
