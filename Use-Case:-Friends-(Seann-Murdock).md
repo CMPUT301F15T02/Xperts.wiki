@@ -109,6 +109,25 @@ Related Artifacts:| US 02.05.01
 Notes:|
 Open Issues:|
 
+UC02.05.01  ||
+|---|---|
+Use case name:| ViewMyProfile
+Participating Actors:| User(1)
+Goal:| View the users own profile
+Trigger:| User selects the my profile button
+Precondition:| User wants to see their own profile
+Postcondition:| Profile of User is displayed
+Basic Flow|1. User selects My Profile button
+||2. System displays the user's profile containing their contact information
+Exceptions|
+Qualities:| User profile is displayed in under 5 seconds
+Constraints:| Use database of existing Users
+Includes:|
+Extends:|
+Related Artifacts:| US 02.04.01
+Notes:|
+Open Issues:|
+
 #Unit tests
 ```
 import android.test.ActivityInstrumentationTestCase2;
@@ -155,6 +174,7 @@ public class FriendTest extends ActivityInstrumentationTestCase2 {
 		user.addfriend(Jan);
 		assertEquals(user.navigateprofile(user2),1); //User can see profile of friend 
 		assertEquals(user.navigateprofile(user3),1); //User can see profile of non-friend
+                assertEquals(user.navigateprofile(user),1); // User can see their own profile
 	}
 }
 ```	
