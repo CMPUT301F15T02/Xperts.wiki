@@ -1,6 +1,31 @@
 #Friends
 UC02.01.01  ||
 |---|---|
+Use case name:|TrackUser
+Participating Actors:| User
+Goal:| User tracks and finds another user
+Trigger:| User clicks add button in friends
+Precondition:| User knows the textual username of the friend they want to track
+Postcondition:| On success User has found friend
+Basic Flow|1. User Navigates to the friends activity
+||2. User selects "Add" button
+||3. System asks user to input the username of the friend they would like to find
+||4. User enters the username of the other user
+||5. System verifies that the entered username exists
+||6. System displays user's profile
+Exceptions|5. The entered username does not exist
+||5.1 System displays an error
+||5.2 System returns to step 3
+Qualities:| System responds in under 5 seconds for displaying user's profile
+Constraints:| Use list/database of existing Users
+Includes:|
+Extends:|
+Related Artifacts:| US02.01.01
+Notes:|
+Open Issues:|
+
+UC02.02.01  ||
+|---|---|
 Use case name:|AddFriend
 Participating Actors:| User
 Goal:| User adds a friend to their friend list 
@@ -25,11 +50,11 @@ Qualities:| System responds in under 5 seconds for adding a username to a user's
 Constraints:| Use list/database of existing Users
 Includes:|
 Extends:|
-Related Artifacts:| US02.01.01, US02.02.01
+Related Artifacts:|US02.02.01
 Notes:| Perhaps we should add the ability to add a friend directly from a User's profile.
 Open Issues:|
 
-UC02.02.01  ||
+UC02.03.01  ||
 |---|---|
 Use case name:|RemoveFriend
 Participating Actors:| User
@@ -54,62 +79,7 @@ Related Artifacts:| US02.03.01
 Notes:| Perhaps we should add the ability to remove a friend directly from a User's profile.
 Open Issues:|
 
-UC02.03.01  ||
-|---|---|
-Use case name:| CreateNewUserAccount
-Participating Actors:| User
-Goal:| Create a new User in the application database
-Trigger:|User selects the Signup button from the main screen
-Precondition:|The User wants to create an account for the application and knows what username they would like to have
-Postcondition:|A new User account is created
-Basic Flow|1. User selects the Sign up button from the main screen 
-||2. System prompts User to enter an email address and username
-||3. User enters their email address and username
-||4. System verifies that the entered email is a real email
-||5. System verifies that the entered email is not already in use in the system
-||6. System verifies that the entered username is not already in use in the system
-||7. System asks User for additional information (Contact information, City, ...)
-||8. User enters their information
-||9. System stores the user information 
-Exceptions|4. Email is not real/incorrectly formatted
-||4.1 System displays an error
-||4.2 System returns to step 2
-||5. Email is already in use in the system
-||5.1 System displays an error
-||5.2 System returns to step 2
-||6. Username is already in use
-||6.1 System displays an error
-||6.2 System returns to step 2
-Qualities:|System stores and creates a new user in under 5 seconds
-Constraints:| Use database of existing Users
-Includes:|
-Extends:|
-Related Artifacts:|US02.04.01
-Notes:|
-Open Issues:|
-
 UC02.04.01  ||
-|---|---|
-Use case name:| ViewProfile
-Participating Actors:| User(1), User(2) 
-Goal:| View the profile of known User
-Trigger:| User selects the Username of another User
-Precondition:| User is presented with the Username of another User
-Postcondition:| Profile of other User is displayed
-Basic Flow|1. User selects the Username of the other User
-||2. System displays a menu
-||3. User selects view profile menu option
-||4. System displays Profile of selected User
-Exceptions|
-Qualities:| User profile is displayed in under 5 seconds
-Constraints:| Use database of existing Users
-Includes:|
-Extends:|
-Related Artifacts:| US 02.05.01
-Notes:|
-Open Issues:|
-
-UC02.05.01  ||
 |---|---|
 Use case name:| ViewMyProfile
 Participating Actors:| User(1)
@@ -125,6 +95,27 @@ Constraints:| Use database of existing Users
 Includes:|
 Extends:|
 Related Artifacts:| US 02.04.01
+Notes:|
+Open Issues:|
+
+UC02.05.01  ||
+|---|---|
+Use case name:| ViewFriendProfile
+Participating Actors:| User(1), User(2) 
+Goal:| View the profile of known User
+Trigger:| User selects the Username of another User
+Precondition:| User is presented with the Username of another User
+Postcondition:| Profile of other User is displayed
+Basic Flow|1. User selects the Username of the other User
+||2. System displays a menu
+||3. User selects view profile menu option
+||4. System displays Profile of selected User
+Exceptions|
+Qualities:| User profile is displayed in under 5 seconds
+Constraints:| Use database of existing Users
+Includes:|
+Extends:|
+Related Artifacts:| US 02.05.01
 Notes:|
 Open Issues:|
 
