@@ -20,7 +20,7 @@ Qualities:| System returns search information in under 15 seconds
 Constraints:| Use existing User database
 Includes:|
 Extends:|
-Related Artifacts:| US03.01.01, US03.01.02, US03.01.03, US03.02.01
+Related Artifacts:| US03.01.01
 Notes:|
 Open Issues:|
 
@@ -86,7 +86,7 @@ Qualities:| System adds item in under 5 seconds
 Constraints:| Use existing User database
 Includes:|
 Extends:|
-Related Artifacts:|  US04.02.01
+Related Artifacts:|  US03.02.01
 Notes:|
 Open Issues:|
 
