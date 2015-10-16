@@ -87,18 +87,18 @@ Related Artifacts:| US06.04.01
 Notes:|
 Open Issues:|
 
-| UC05.05.01 | See US10.01.01 |
+| UC05.05.01 |  |
 | ---------- | -------------- |
-| Use case name: | ToggleImageDownload |
-| Triggering event: | Borrower tells the system to either allow or disallow image downloading |
-| Brief description: | When the Borrower whishes to allows or block image downloading, the system should comply and only download image when allowed |
+| Use case name: | DownloadImage |
+| Triggering event: | Borrower wants to manually download an inventory image|
+| Goal: | Borrower downloads image |
 | Actors: | Borrower |
-| Precondition: | Borrower tells the system to allow or block image downloads |
-| Postcondition: | System either starts or stops downloading new images |
-| Normal Execution Path: | 1. Borrower is browsing the settings (US10.01.01) |
-|| 2. Borrower toggles the switch to allow or disallow image downloading |
-|| 3. Systems responds accordingly |
-| Exception Path : | None |
+| Precondition: | Borrower has disabled photo downloads (Use Case ToggleImageDownload) and wants to download an image of a service|
+| Postcondition: | Borrower downloads an image |
+| Normal Execution Path: | 1. Borrower clicks Load Image |
+|| 2. system loads image |
+| Exception Path : | 2. Service has no images |
+||2.1 System tells Borrower "No images available"|
 Qualities:| 
 Constraints:| 
 Includes:|
