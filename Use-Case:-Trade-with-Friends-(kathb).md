@@ -25,7 +25,7 @@ Open Issues:|
 
 UC04.02.01 ||
 |---|---|
-Use case name:| BeNotifiedOfOffer
+Use case name:| NotifyOwner
 Participating Actors:| Borrower, Owner
 Goal:| Owner will be notified of trade offered by Borrower
 Trigger:| Borrower offers a trade
