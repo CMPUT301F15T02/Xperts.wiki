@@ -154,4 +154,6 @@ public class SearchTest extends ActivityInstrumentationTestCase2 {
                user.addService(service);
                assertFalse(user2.servicelist.contains(service)); //not visible to others
                assertTrue(user.servicelist.contains(service));  // visible to self
+        }
+
 }
