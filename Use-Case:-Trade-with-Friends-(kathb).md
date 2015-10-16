@@ -23,7 +23,7 @@ Related Artifacts:| US04.01.01
 Notes:|
 Open Issues:|
 
-UC04.01.01 ||
+UC04.02.01 ||
 |---|---|
 Use case name:| BeNotifiedOfOffer
 Participating Actors:| Borrower, Owner
@@ -43,7 +43,7 @@ Related Artifacts:| US04.02.01
 Notes:|
 Open Issues:|
 
-|  UC04.02.01 |   |
+|  UC04.03.01 |   |
 |---|---|
 Use Case Name | AcceptOrDeclineTrade   |
 |Actors   | Owner  |
@@ -63,7 +63,7 @@ Related Artifacts:| US04.03.01
 Notes:|
 Open Issues:|
 
-|  UC04.03.01 |   |
+|  UC04.04.01 |   |
 |---|---|
 |Use Case Name |OfferCounterTrade|
 |Actors   |Owner|
@@ -83,7 +83,7 @@ Notes:|
 Open Issues:|
 
 
-|  UC04.04.01 |   |
+|  UC04.05.01 |   |
 |---|---|
 |Use Case Name |EditTrade|
 |Actors   |Owner, Borrower|
@@ -104,7 +104,7 @@ Notes:|
 Open Issues:|
 
 
-|  UC04.05.01 |   |
+|  UC04.06.01 |   |
 |---|---|
 |Use Case Name |DeleteTrade|
 |Actors   |Borrower|
@@ -126,7 +126,7 @@ Open Issues:|
 
 
 
-|  UC04.06.01 |   |
+|  UC04.07.01 |   |
 |---|---|
 |Use Case Name |NotifyOfAcceptedTrade|
 |Actors   |Owner, Borrower|
@@ -148,7 +148,7 @@ Open Issues:|
 
 
 
-|  UC04.07.01 |   |
+|  UC04.08.01 |   |
 |---|---|
 |Use Case Name |BrowseMyTrades|
 |Actors   |User|
@@ -169,7 +169,7 @@ Related Artifacts:| US04.08.01
 Notes:|
 Open Issues:|
 
-|  UC04.07.02 |   |
+|  UC04.09.02 |   |
 |---|---|
 |Use Case Name |BrowseMyTradesAsBorrower|
 |Actors   |User|
@@ -192,7 +192,7 @@ Related Artifacts:| US04.09.01
 Notes:|
 Open Issues:|
 
-|  UC04.07.02 |   |
+|  UC04.10.02 |   |
 |---|---|
 |Use Case Name |BrowseMyTradesAsOwner|
 |Actors   |User|
