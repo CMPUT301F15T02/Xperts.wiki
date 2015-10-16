@@ -4,22 +4,42 @@ UC04.01.01 ||
 |---|---|
 Use case name:| OfferTrade
 Participating Actors:| Borrower, Owner
-Goal:| Create a trade event
+Goal:| Borrower offers a trade with a friend
 Trigger:| Borrower presses the trade button
 Precondition:| Borrower knows which item it wants to make an offer for
-Postcondition:| Owner is notified of a pending trade request
+Postcondition:| Borrower makes an offer
 Basic Flow|1. Borrower selects a Service they would like to trade for
 ||2. System asks the Borrower what service (if any) they will offer
 ||3. Borrower selects the Services they are offering
 ||4. System asks Borrower to confirm the trade
 ||5. Borrower confirms trade details
-||6. System creates a new trade and notifies the Owner of the pending trade
+||6. System creates a new trade
 Exceptions|
 Qualities:|
 Constraints:|
 Includes:|
 Extends:|
-Related Artifacts:| US04.01.01, US04.02.01
+Related Artifacts:| US04.01.01
+Notes:|
+Open Issues:|
+
+UC04.01.01 ||
+|---|---|
+Use case name:| BeNotifiedOfOffer
+Participating Actors:| Borrower, Owner
+Goal:| Owner will be notified of trade offered by Borrower
+Trigger:| Borrower offers a trade
+Precondition:| Borrower initiates trade with Owner
+Postcondition:| Owner is notified of a pending trade request
+Basic Flow|1. Borrower offers a trade (Use Case OfferTrade)
+||2. System creates a new trade
+||3. System notifies Owner of the trade request
+Exceptions|
+Qualities:|
+Constraints:|
+Includes:|
+Extends:|
+Related Artifacts:| US04.02.01
 Notes:|
 Open Issues:|
 
