@@ -26,6 +26,29 @@ Open Issues:|
 
 UC03.02.01 ||
 |---|---|
+Use case name:| ServiceTextSearch
+Participating Actors:| User
+Goal:| User wishes to search the inventories of friends by Text Query
+Trigger:| User selects the Search option
+Precondition:| User knows the name of a service they wish to view, User knows at least one User
+Postcondition:| On success, services which match the criteria are displayed
+Basic Flow|1. User selects Browse Services button
+||2. System displays all friends services
+||3. User Selects search glass button
+||4. System displays text query search box
+||5. User enters a text query
+||6. System returns and displays only the services that match this query
+Exceptions| 
+Qualities:| System returns search information in under 15 seconds
+Constraints:| Use existing User database
+Includes:|
+Extends:|
+Related Artifacts:|  US03.01.03
+Notes:|
+Open Issues:|
+
+UC03.03.01 ||
+|---|---|
 Use case name:| ServiceCategorySearch
 Participating Actors:| User
 Goal:| User wishes to search the inventories of friends by category
@@ -43,9 +66,10 @@ Qualities:| System returns search information in under 15 seconds
 Constraints:| Use existing User database
 Includes:|
 Extends:|
-Related Artifacts:|  US03.01.02,
+Related Artifacts:|  US03.01.02
 Notes:|
 Open Issues:|
+
 
 
 #Unit Tests
