@@ -40,7 +40,7 @@ Goal:| Owner wants to view an inventory service
 Triggering event:| The owner selects an inventory service
 Precondition:| System must display inventory
 Postcondition:| System must display service
-Normal Execution Path| 1. Owner invokes UCI1
+Normal Execution Path| 1. Owner invokes UC01.01.01
 || 2. Owner tells the system they want to view a service
 || 3. System displays the service to the screen
 Exception Path:| None
@@ -62,7 +62,7 @@ Goal:| Owner wants to add a service to the inventory
 Triggering event:| Actor selects add a service
 Precondition:| System must display inventory
 Postcondition:| System must add the service
-Normal Execution Path|1. UCI2
+Normal Execution Path|1. UC01.02.01
 ||2. Owner tells the system to add a service
 ||3. System brings up edit screen for new item
 ||4. System displays the updated service to the screen
@@ -85,7 +85,7 @@ Goal:| Owner wants to edit a service
 Triggering event:| Owner selects to edit a service
 Precondition:| Owner must have an inventory with items to edit
 Postcondition:| System updates service and displays it to user
-Normal Execution Path| 1. UCI2
+Normal Execution Path| 1. UC01.02.01
 || 2. Owner tells the system they want to edit a specific item
 || 3. Owner edits the item
 || 4. Owner selects finish
@@ -110,7 +110,7 @@ Goal:| Owner wants to delete a service
 Triggering event:| Owner selects to delete a service
 Precondition:| Owner must have a service to delete in the inventory
 Postcondition:| System deletes item and shows updated inventory list to user
-Normal Execution Path| 1. UCI2
+Normal Execution Path| 1. UC01.02.01
 || 2. Owner tells the system to delete an item
 || 3. System deletes the item from the inventory
 || 4. System displays updated inventory
@@ -134,7 +134,7 @@ Goal:| Owner wants to set if a service is shareable
 Triggering event:| Actor selects if a service is shareable
 Precondition:| System must display service
 Postcondition:| System must update the service
-Normal Execution Path|1. UCI2
+Normal Execution Path|1. UC01.02.01
 ||2. Owner tells the system if an item is shareable
 ||3. System updates if a service is shareable or not 
 ||4. System displays the updated service to the screen
@@ -157,7 +157,7 @@ Goal:| Owner wants to choose the category of a service
 Triggering event:| Owner selects the category for a service
 Precondition:| Owner must have a service to delete in the inventory
 Postcondition:| System updates service category and displays service
-Normal Execution Path| 1. UCI2
+Normal Execution Path| 1. UC01.02.01
 || 2. Owner tells the system to update service category
 || 3. System updates the category of the service
 || 4. System displays the updated service
@@ -181,7 +181,7 @@ Goal:| Owner wants to describe a service
 Triggering event:| Owner selects to describe a service
 Precondition:| Owner must have a service to describe
 Postcondition:| System displays the service description
-Normal Execution Path| 1. UCI2
+Normal Execution Path| 1. UC01.02.01
 || 2. Owner provides the description of service
 || 3. System updates the description
 || 4. System displays the services description
