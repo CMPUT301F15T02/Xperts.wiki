@@ -7,7 +7,7 @@ Trigger:|Owner wants to add to inventory while offline.
 Precondition:|System is not connected to server.
 Postcondition:|Inventory changes are added to server.
 Basic Flow|1. Owner makes inventory item stored locally.
-||2.System will listen if there is internet connection
+||2. System will listen if there is internet connection
 ||3. If there is internet connection, push service trades
 Exceptions|None. If there is no connection to server, data is stored locally, by default
 Qualities:|
@@ -47,8 +47,8 @@ Goal:|Borrower is able to view search history
 Trigger:|Borrower views the inventories of friends that they previously looked at
 Precondition:|Borrower wants to view inventories of friends they've already looked at.
 Postcondition:|Cached inventories from local storage is loaded on to the screen
-Basic Flow|1.Borrower clicks on Search History
-||2.System loads cached items from local storage
+Basic Flow|1. Borrower clicks on Search History
+||2. System loads cached items from local storage
 ||3. System displays cached items on the screen
 Exceptions|2. There are no cached items
 ||2.1 System displays error message "No history found"||
@@ -67,53 +67,94 @@ public class BehaviourTest extends ActivityInstrumentationTestCase2 {
     super(MainActivity.class);
   }
 
-  public void testPushOffersToServer() {
+  /* 
+  Services and Trades should be done in offline mode first, changes are saved in local storage.
+  Then System write changes to server when internet connection is detected.
+  */
+ 
+  // Test that a service offer is added offline
+  public void testAddOffersOffline() {
     User owner = new User("username");
     ArrayList<Service> offers = new ArrayList<>();
-    
-    // Owner makes service offers
+
+    // Owner makes service offers offline
     Service service = new Service("test");
     offers.add(service);
     owner.setOffers(offers);
-    new IOManager().pushToServer("username", owner);
 
-    // Owner changes his service offers
-    offers.get(0).setName("newTest");
-    owner.setOffers(offers);
-    new IOManager().pushToServer("username", owner);
- 
-    // Retrieve from server
-    User owner_server = new IOManager().pullFromServer("username");
+    // Saves to local storage
+    new IOManager().writeToFile(owner);
 
-    assertEquals(offers, owner_server.getOffers());
+    User ownerLocal = new IOManager().loadFromFile("username");
+    assertEquals(offers, ownerLocal.getOffers());
   }
 
-  public void testPushTradesToServer() {
+  // Test that an offline service offer is added to server when internet connection is detected  
+  public void testPushOffersToServer() {
+    // Loads user from local storage
+    User ownerLocal = new IOManager().loadFromFile("username");
+
+    // Writes to server (if internet is detected) 
+    new IOManager().pushToServer(ownerLocal);
+
+    // Owner changes his service offers offline
+    ownerLocal.getOffers.get(0).setName("newTest");
+
+    // Writes change to local storage
+    new IOManager().writeToFile(ownerLocal);
+   
+    // Writes change to server (if internet is detected)
+    new IOManager().pushToServer(ownerLocal);
+
+    // Retrieves from server
+    User ownerServer = new IOManager().pullFromServer("username");
+
+    assertEquals(ownerLocal.getOffers(), ownerServer.getOffers());
+  }
+
+  // Test that a trade can be done offline
+  public void testTradeOffline() {
     User borrower = new User("username");
     ArrayList<Service> gives = new ArrayList<>();
     ArrayList<Service> receives = new ArrayList<>();
-    
-    // Borrower makes trade
+
+    // Borrower makes trade offline
     Service give = new Service("test");
     gives.add(give);
     Service receive = new Service("newTest");
     receives.add(service);
     borrower.setGives(gives);
     borrower.setReceives(receives);
-    new IOManager().pushToServer("username", borrower);
 
-    // Retrieve from server
-    User borrower_server = new IOManager().pullFromServer("username");
+    // Writes trade to local storage
+    new IOManager().writeToFile(borrower);
 
-    assertEquals(gives, borrower_server.getGives());
-    assertEquals(receives, borrower_server.getReceives());
+    User borrowerLocal = new IOManager().loadFromFile("username");
+    assertEquals(gives, borrowerLocal.getGives());
+    assertEquals(receives, borrowerLocal.getReceives());
   }
 
-  public void testHistoryNotEmpty() {
-    ArrayList<Service> historyList = new ArrayList<>();
+  // Test that an offline trade can be written to server if internet is detected  
+  public void testPushTradesToServer() {
+    // Loads borrower from local storage
+    User borrowerLocal = new IOManager().loadFromFile("username");
+
+    // Writes to server (if internet is detected) 
+    new IOManager().pushToServer(borrowerLocal);
+
+    // Retrieves from server
+    User borrowerServer = new IOManager().pullFromServer("username");
+
+    assertEquals(borrowerLocal.getGives(), borrowerServer.getGives());
+    assertEquals(borrowerLocal.getReceives(), borrowerServer.getReceives());
+  }
+
+  // Test borrower's search history 
+  public void testSearchHistory() {
+    User borrower = new User("username");
     Service service = new Service("test");
-    historyList.add(service);
-    assertFalse(historyList.size(), 0);
+    borrower.getHistoryList().add(service);
+    assertFalse(borrower.getHistoryList().size(), 0);
   }
 }
 ```
