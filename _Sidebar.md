@@ -15,6 +15,7 @@
         * [Configuration](https://github.com/CMPUT301F15T02/Xperts/wiki/Use-Case:-Configuration-(lucahuy))
     * [J-Unit Tests](https://github.com/CMPUT301F15T02/Xperts/tree/master/xpertsAppTest/src)
     * [Release Plan](https://github.com/CMPUT301F15T02/Xperts/wiki/Release-Plan)
+    * [UML](https://github.com/CMPUT301F15T02/Xperts/wiki/UML)
     * [Glossary](https://github.com/CMPUT301F15T02/Xperts/wiki/Glossary)
 
     
