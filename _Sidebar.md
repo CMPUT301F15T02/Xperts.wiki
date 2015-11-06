@@ -26,4 +26,4 @@
     * [Test Cases] (https://github.com/CMPUT301F15T02/Xperts/tree/master/XpertsApp/app/src/androidTest/java/ca/ualberta/cs/xpertsapp)
     * [UML] (https://github.com/CMPUT301F15T02/Xperts/wiki/UML)
     * [Release Plan] (https://github.com/CMPUT301F15T02/Xperts/wiki/Release-Plan)
-    * [Reuse Statement] ()
+    * [Reuse Statement] (https://github.com/CMPUT301F15T02/Xperts/wiki/Reuse-Statment)
