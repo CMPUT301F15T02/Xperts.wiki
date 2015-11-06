@@ -1,1 +1,1 @@
-Welcome to the Xperts wiki!
+Welcome to the Xperts wiki! Use the sidebar to navigate to the appropriate section.
