@@ -1,1 +1,1 @@
-![](https://github.com/CMPUT301F15T02/Xperts/blob/master/docs/uml.png)
+![](https://github.com/CMPUT301F15T02/Xperts/blob/master/docs/UML.png)
