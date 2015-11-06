@@ -22,7 +22,7 @@
     * [Glossary](https://github.com/CMPUT301F15T02/Xperts/wiki/Glossary)
 * Project Part 4
     * [Code Base](https://github.com/CMPUT301F15T02/Xperts/tree/master/XpertsApp/app/src/main)
-    * [Documentation (Javadoc)] (https://github.com/CMPUT301F15T02/Xperts/tree/master/docs/JavaDoc)
+    * [Documentation (Javadoc)] (http://cmput301f15t02.github.io/Xperts/)
     * [Test Cases] (https://github.com/CMPUT301F15T02/Xperts/tree/master/XpertsApp/app/src/androidTest/java/ca/ualberta/cs/xpertsapp)
     * [UML] (https://github.com/CMPUT301F15T02/Xperts/wiki/UML)
     * [Release Plan] (https://github.com/CMPUT301F15T02/Xperts/wiki/Release-Plan)
