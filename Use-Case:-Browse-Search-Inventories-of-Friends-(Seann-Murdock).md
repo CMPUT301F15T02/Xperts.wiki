@@ -4,19 +4,16 @@ UC03.01.01 ||
 Use case name:| ServiceSearch
 Participating Actors:| User
 Goal:| User wishes to search the inventories of friends 
-Trigger:| User selects the Search option
-Precondition:| User knows the name or category of a service, User knows at least one User
-Postcondition:| On success, services which match the criteria are displayed
-Basic Flow|1. System prompts user to choose text query or category search
-||2. User selects desired search method
-||3. System asks user for search parameters
-||4. User enters search parameters
-||5. System parses publicly shared services in inventories of known Users for Services matching the search parameters
-||6. System returns and displays the results of the search
-Exceptions| 4.1.0 User doesn't enter any search parameters
-||4.1.1 System displays an error
-||4.1.2 System returns to step 2
-Qualities:| System returns search information in under 15 seconds
+Trigger:| User selects the Browse option
+Precondition:| User has friends with services
+Postcondition:| On success, services belonging to the users friends are shown
+Basic Flow|1. User selects browse option 
+||2. System parses services in inventories of known User's friends for Services
+||3. System displays the services to the user
+Exceptions| 4.1.0 User doesn't have any friends, or his friends have no services
+||4.1.1 System displays an message to the user telling him he has no friends, or his friends have no services
+||4.1.2 System returns to step 1
+Qualities:| System returns services in under 15 seconds
 Constraints:| Use existing User database
 Includes:|
 Extends:|
@@ -74,15 +71,15 @@ UC03.04.01 ||
 |---|---|
 Use case name:| SetServicePrivacy
 Participating Actors:| User
-Goal:| User wishes to set the visibility of a service
-Trigger:| User is adding a service
-Precondition:| User is adding a service and wants to set it to private (offer only)
-Postcondition:| On success, service will be added to user's inventory but only visible to the user
-Basic Flow|1. User invokes UC01.03.01
-||2. User selects the private/public toggle button (default is public)
-||3. System adds the item to the user's inventory
+Goal:| User only sees publicly shared items
+Trigger:| User selects the browse option
+Precondition:| User has friends with services that are both private and public
+Postcondition:| On success, User only sees the services that are public
+Basic Flow|1. User selects browse option
+||2. System parses publicly shared services in inventories of User's friends for Services
+||3. System displays public services belonging to User's friends
 Exceptions| 
-Qualities:| System adds item in under 5 seconds
+Qualities:| System returns results under 15 sec. 
 Constraints:| Use existing User database
 Includes:|
 Extends:|
