@@ -3,6 +3,9 @@
     * [Sep 29] (https://github.com/CMPUT301F15T02/Xperts/wiki/Meeting---Sep.-29)
     * [Oct 6] (https://github.com/CMPUT301F15T02/Xperts/wiki/Meeting-Oct.-6)
     * [Oct 13] (https://github.com/CMPUT301F15T02/Xperts/wiki/Meeting---Oct.-13)
+    * [Oct 20] (https://github.com/CMPUT301F15T02/Xperts/wiki/Meeting-Oct.-20)
+    * [Oct 27] (https://github.com/CMPUT301F15T02/Xperts/wiki/Oct-27)
+    * [Nov 3] (https://github.com/CMPUT301F15T02/Xperts/wiki/Meeting-Nov-3)
 * Project Part 2
     * [UI Mockups, Storyboard, and Prototype](https://github.com/CMPUT301F15T02/Xperts/wiki/UI-Storyboard-and-Prototype)
     * Use Cases
@@ -17,6 +20,5 @@
     * [Release Plan](https://github.com/CMPUT301F15T02/Xperts/wiki/Release-Plan)
     * [UML](https://github.com/CMPUT301F15T02/Xperts/wiki/UML)
     * [Glossary](https://github.com/CMPUT301F15T02/Xperts/wiki/Glossary)
-
-    
-
+* Project Part 3
+    * [UI Mockups, Storyboard, and Prototype](https://github.com/CMPUT301F15T02/Xperts/wiki/UI-Storyboard-and-Prototype)
