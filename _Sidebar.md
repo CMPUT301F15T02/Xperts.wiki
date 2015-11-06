@@ -6,7 +6,7 @@
     * [Oct 20] (https://github.com/CMPUT301F15T02/Xperts/wiki/Meeting-Oct.-20)
     * [Oct 27] (https://github.com/CMPUT301F15T02/Xperts/wiki/Oct-27)
     * [Nov 3] (https://github.com/CMPUT301F15T02/Xperts/wiki/Meeting-Nov-3)
-* Project Part 2
+* Project Part 2 and 3
     * [UI Mockups, Storyboard, and Prototype](https://github.com/CMPUT301F15T02/Xperts/wiki/UI-Storyboard-and-Prototype)
     * Use Cases
         * [Inventory](https://github.com/CMPUT301F15T02/Xperts/wiki/Use-Case:-Inventory)
@@ -20,7 +20,7 @@
     * [Release Plan](https://github.com/CMPUT301F15T02/Xperts/wiki/Release-Plan)
     * [UML](https://github.com/CMPUT301F15T02/Xperts/wiki/UML)
     * [Glossary](https://github.com/CMPUT301F15T02/Xperts/wiki/Glossary)
-* Project Part 3
+* Project Part 4
     * [Code Base](https://github.com/CMPUT301F15T02/Xperts/tree/master/XpertsApp/app/src/main)
     * [Documentation (Javadoc)] (https://github.com/CMPUT301F15T02/Xperts/tree/master/docs/JavaDoc)
     * [Test Cases] (https://github.com/CMPUT301F15T02/Xperts/tree/master/XpertsApp/app/src/androidTest/java/ca/ualberta/cs/xpertsapp)
