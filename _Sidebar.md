@@ -6,6 +6,7 @@
     * [Oct 20] (https://github.com/CMPUT301F15T02/Xperts/wiki/Meeting-Oct.-20)
     * [Oct 27] (https://github.com/CMPUT301F15T02/Xperts/wiki/Oct-27)
     * [Nov 3] (https://github.com/CMPUT301F15T02/Xperts/wiki/Meeting-Nov-3)
+    * [Nov 17] (https://github.com/CMPUT301F15T02/Xperts/wiki/Meeting-Nov-17)
 * Project Part 2 and 3
     * [UI Mockups, Storyboard, and Prototype](https://github.com/CMPUT301F15T02/Xperts/wiki/UI-Storyboard-and-Prototype)
     * Use Cases
