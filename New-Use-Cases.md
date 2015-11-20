@@ -1,3 +1,6 @@
+####US04.10.01
+As an owner, I can set a trade to complete when the owner carries out the service for the borrower and the service is now available again.
+
 UC04.10.01 ||
 |---|---|
 Use case name:| CompleteTrade
@@ -14,5 +17,51 @@ Constraints:|
 Includes:|
 Extends:|
 Related Artifacts:| US04.10.01
+Notes:|
+Open Issues:|
+
+
+####US04.11.01
+As an owner or borrower, a trade is considered current and in-progress while the service has not been completed.
+
+UC04.11.01 ||
+|---|---|
+Use case name:| In-progressTrade
+Participating Actors:| Borrower, Owner
+Goal:| Trade state is in-progress while service has not been completed
+Trigger:| Owner accepts trade
+Precondition:| Trade accepted but service not yet completed by the Owner
+Postcondition:| Trade state is in-progress while waiting for service to be completed
+Basic Flow|1. Owner accepts trade and service has not been completed yet
+||2. System sets trade state to in-progress
+Exceptions|
+Qualities:|
+Constraints:|
+Includes:|
+Extends:|
+Related Artifacts:| US04.11.01
+Notes:|
+Open Issues:|
+
+####US04.12.01
+As an owner or borrower, I should be able to browse in-progress trades, and complete trades.
+
+UC04.12.01 ||
+|---|---|
+Use case name:| BrowseInProgressAndCompleteTrades
+Participating Actors:| User
+Goal:| User browses in-progress and complete trades
+Trigger:| User chooses in-progress or complete filter on Trades page
+Precondition:| User wants to browse their in-progress and complete trades
+Postcondition:| User browses all their in-progress and complete trades
+Basic Flow|1. User selects in-progress or complete filter on Trades page
+||2. System loads all in-progress or complete trades
+Exceptions|2. User has no in-progress or complete trades
+||2.1 System returns no trades
+Qualities:|
+Constraints:|
+Includes:|
+Extends:|
+Related Artifacts:| US04.12.01
 Notes:|
 Open Issues:|
