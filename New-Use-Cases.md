@@ -1,4 +1,4 @@
-UC04.01.01 ||
+UC04.10.01 ||
 |---|---|
 Use case name:| CompleteTrade
 Participating Actors:| Borrower, Owner
