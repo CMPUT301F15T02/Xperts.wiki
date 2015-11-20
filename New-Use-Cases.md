@@ -86,3 +86,23 @@ Extends:|
 Related Artifacts:| US12.01.01
 Notes:|
 Open Issues:|
+
+##Item Cloning (Option 2)
+UC13.01.01 ||
+|---|---|
+Use case name:| CloneService
+Participating Actors:| User
+Goal:| User clone's another user's service
+Trigger:| User selects clone service on another user's service
+Precondition:| User wants to offer same service as another user and wants to clone it
+Postcondition:| User has new service with same information as other user
+Basic Flow|1. User selects clone service
+||2. System creates new service for user and fills in all service information with the same info as cloned service
+Exceptions|
+Qualities:|
+Constraints:|
+Includes:|
+Extends:|
+Related Artifacts:| US13.01.01
+Notes:|
+Open Issues:|
