@@ -28,3 +28,5 @@
     * [UML] (https://github.com/CMPUT301F15T02/Xperts/wiki/UML)
     * [Release Plan] (https://github.com/CMPUT301F15T02/Xperts/wiki/Release-Plan)
     * [Reuse Statement] (https://github.com/CMPUT301F15T02/Xperts/wiki/Reuse-Statment)
+* Project Part 5
+    * [New Use Cases] (https://github.com/CMPUT301F15T02/Xperts/wiki/New-Use-Cases)
