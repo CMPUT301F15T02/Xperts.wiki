@@ -65,3 +65,24 @@ Extends:|
 Related Artifacts:| US04.12.01
 Notes:|
 Open Issues:|
+
+##Top Traders (Option 2)
+UC12.01.01 ||
+|---|---|
+Use case name:| SeeTopTraders
+Participating Actors:| User
+Goal:| User sees other users with trades that are current, in-progress and complete
+Trigger:| User selects top-traders filter on Friends page
+Precondition:| User want to see users who are top-traders
+Postcondition:| User sees friends and users who are top-traders
+Basic Flow|1. User selects top-traders filter
+||2. System loads friends and users ordered by how many successful trades they have
+Exceptions|2. There are no other users
+||2.1 System returns no top-traders
+Qualities:|
+Constraints:|
+Includes:|
+Extends:|
+Related Artifacts:| US12.01.01
+Notes:|
+Open Issues:|
