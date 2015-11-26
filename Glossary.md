@@ -32,7 +32,19 @@ An _**image**_ is a graphics file.
 
 A _**cache**_ is an area of memory where inventories of friends are kept while browsing offline.
 
-A user is _**offline**_ when the app is not connected to the Internet. 
+A user is _**offline**_ when the app is not connected to the Internet.
+
+_**Geolocation**_, or _**location**_, is the geographical location of a person or device by determined by means of digital information processed via the Internet.<sup>8</sup> 
+
+A trade is _**complete**_ when the owner carries out the service for the borrower and the borrower carries out the service for the owner.<sup>9</sup>
+
+A trade is _**in-progress**_ while the services have not been completed.<sup>10</sup>
+
+A trade is _**pending**_ while waiting for the owner of the trade to accept or decline the request.<sup>11</sup>
+
+A top trader is a user with successful (current, in-progress, and complete) trades. The more successful traders, the more top the trader.<sup>12</sup>
+
+When a user _**clones**_ a service of another user, they are making an exact copy of that service for their own inventory.<sup>13</sup>
 
 
 
@@ -43,5 +55,11 @@ A user is _**offline**_ when the app is not connected to the Internet.
 5. http://www.merriam-webster.com/dictionary/category
 6. http://www.thefreedictionary.com/trade
 7. https://www.facebook.com/help/327994277286267/
+8. http://www.oxforddictionaries.com/definition/english/geolocation
+9. US 04.10.01
+10. US 04.11.01
+11. http://beta.merriam-webster.com/dictionary/pending
+12. US 12.01.01
+13. http://beta.merriam-webster.com/dictionary/clone
 
-All accessed October 8, 2015.
+1-7 accessed October 8, 2015, 8-13 accessed November 26, 2015.
