@@ -165,6 +165,7 @@ Notes:|
 Open Issues:|
 
 ##Top Traders (Option 2)
+####US12.01.01
 As a user, I should be able to see friends and users who are top-traders. Top traders are users with successful (current, in-progress, and complete) trades. The more successful traders, the more top the trader.
 
 UC12.01.01 ||
@@ -188,6 +189,7 @@ Notes:|
 Open Issues:|
 
 ##Item Cloning (Option 2)
+####US13.01.01
 As an owner, I should be able to clone another user's service, if I offer it. E.g. I offer the same snow shoveling service as my friend and I don't want to type it in again.
 
 UC13.01.01 ||
