@@ -29,7 +29,11 @@
     * [Release Plan] (https://github.com/CMPUT301F15T02/Xperts/wiki/Release-Plan)
     * [Reuse Statement] (https://github.com/CMPUT301F15T02/Xperts/wiki/Reuse-Statment)
 * Project Part 5
+    * [Code Base](https://github.com/CMPUT301F15T02/Xperts/tree/master/XpertsApp/app/src/main)
     * [New Use Cases] (https://github.com/CMPUT301F15T02/Xperts/wiki/New-Use-Cases)
+    * [Test Cases] (https://github.com/CMPUT301F15T02/Xperts/tree/master/XpertsApp/app/src/androidTest/java/ca/ualberta/cs/xpertsapp)
     * [Release Plan] (https://github.com/CMPUT301F15T02/Xperts/wiki/Release-Plan-Project-Part-5)
     * [UML] (https://github.com/CMPUT301F15T02/Xperts/wiki/UML-part-5)
+    * [Documentation (Javadoc)] (http://cmput301f15t02.github.io/Xperts/)
     * [Reuse Statement] (https://github.com/CMPUT301F15T02/Xperts/wiki/Reuse-Statement-part-5)
+    * [Video Demo] (https://youtu.be/9q-cRY8kVAs)
