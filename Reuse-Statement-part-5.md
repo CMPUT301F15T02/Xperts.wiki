@@ -15,3 +15,6 @@ to help set background color on item selected. Answer from user Francisco Cabeza
 
 In AddServiceActivity:
 * Used http://developer.android.com/training/camera/photobasics.html to help with using the device camera to take a picture for use in the app.
+
+In TopTradersTest:
+* Used http://stackoverflow.com/questions/24811536/android-listview-get-item-view-by-position to help get list view items by position to check the number of trades shown
