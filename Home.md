@@ -1,1 +1,3 @@
 Welcome to the Xperts wiki! Use the sidebar to navigate to the appropriate section.
+
+[Watch our video to learn more about our app!](https://www.youtube.com/watch?v=9q-cRY8kVAs)
