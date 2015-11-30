@@ -1,0 +1,1 @@
+Make ServiceDetailsActivity, BrowseServiceDetailsActivity, and FriendServiceDetailsActivity one activity.
