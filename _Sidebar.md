@@ -31,3 +31,4 @@
 * Project Part 5
     * [New Use Cases] (https://github.com/CMPUT301F15T02/Xperts/wiki/New-Use-Cases)
     * [Release Plan] (https://github.com/CMPUT301F15T02/Xperts/wiki/Release-Plan-Project-Part-5)
+    * [UML] (https://github.com/CMPUT301F15T02/Xperts/wiki/UML-part-5)
