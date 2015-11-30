@@ -36,4 +36,5 @@
     * [UML] (https://github.com/CMPUT301F15T02/Xperts/wiki/UML-part-5)
     * [Documentation (Javadoc)] (http://cmput301f15t02.github.io/Xperts/)
     * [Reuse Statement] (https://github.com/CMPUT301F15T02/Xperts/wiki/Reuse-Statement-part-5)
+    * [Issue Tracker] (https://github.com/CMPUT301F15T02/Xperts/issues)
     * [Video Demo] (https://youtu.be/9q-cRY8kVAs)
