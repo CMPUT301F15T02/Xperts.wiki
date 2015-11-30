@@ -1,0 +1,4 @@
+In OfferTradeActivity and OfferCounterTradeActivity:
+* Used http://stackoverflow.com/questions/2217753/changing-background-color-of-listview-items-on-android
+to help set background color on item selected. Answer from user Francisco Cabezas on Oct. 4, 2011. Accessed November 27, 2015.
+* http://stackoverflow.com/questions/14510346/nullpointerexception-when-clicking-listview-item to help with NullPointerException from setBackgroundColor, accessed November 27, 2015. Answer from user Leonidos on January 24, 2013.
